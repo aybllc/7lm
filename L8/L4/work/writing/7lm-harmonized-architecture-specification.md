@@ -1,5 +1,5 @@
 <!-- Canonical Markdown form of the Seven-Layer Model (7LM) Harmonized Authoritative Architecture Specification,
-     version of 28 November 2026. This Markdown is the source; the .docx filed beside it is generated from the text
+     version of 18 December 2026. This Markdown is the source; the .docx filed beside it is generated from the text
      below this comment and reads back to it unchanged. The history of versions and changes is at
      L8/L6/history/specification-history.md. -->
 
@@ -9,13 +9,13 @@ Harmonized Authoritative Architecture Specification
 
 Canonical research directory topology and uniform layer information sheets
 
-*7LM Harmonized Authoritative Architecture Specification • 28 November 2026*
+*7LM Harmonized Authoritative Architecture Specification • 18 December 2026*
 
 > Authority\
 > This specification states the controlling 7LM research architecture: one canonical agnostic directory topology and one uniform information sheet for each layer. The structure, layer boundaries, directory prose, machine-metadata distinction, and stated rationales are authoritative for this research program. Capability branches may remain empty when unused; they remain part of the agnostic topology so a project can instantiate them without changing the architecture.
 
 Version\
-Version of 28 November 2026. The history of versions and changes is at L8/L6/history/specification-history.md in the scaffold repository.
+Version of 18 December 2026. The history of versions and changes is at L8/L6/history/specification-history.md in the scaffold repository.
 
 Self-description and machine-instruction rule\
 Every directory carries a local Layer 0 semantic description. In tree notation, /0 denotes that directory's local 0.md without drawing the file as a separate branch. The same directory separately carries machine-readable metadata for machine instructions, constraints, permissions, routing, validation, and lifecycle behavior. /0 carries human-readable meaning; metadata carries machine-actionable instruction. Neither replaces the other. This separation keeps semantic description distinct from machine operation.
@@ -108,7 +108,13 @@ A canonical branch may remain empty when unused. Presence in the agnostic topolo
 
 Directory metadata may enforce a machine rule, but it does not create the human semantic meaning carried by /0. Conversely, /0 does not substitute for machine instructions.
 
-Operational containment and analytic expansion are different relations. A complete architecture may remain owned at one 7LM layer while questions about its origin, justification, development, or effects generate representations at other 7LM layers. The contained architecture is not remapped merely because the inquiry expands.
+Operational containment and analytic expansion are different relations. A complete architecture remains owned at L4, where it is realized, while questions about its origin, justification, development, or effects generate representations at other 7LM layers. The contained architecture is not remapped merely because the inquiry expands.
+
+Railing is anchored at L4. An object is railed only after its L4 containment is fixed: the object as made, written, run, measured, instantiated, operated, or recorded is identified as one L4 object. Every representation the inquiry produces names that L4 object and is owned by the layer that can state it correctly. What has not been made or recorded has no L4 containment and is not railed; a meaning that exists only in the head is written down before it is railed.
+
+The anchor fixes identity, not maturity. A formalism that stops at L2 is anchored by its written record at L4; that record is the formalism as written, not a realization of what it describes, and earns the formalism no engineering standing at L3, no finding at L5, and no release at L7.
+
+Construction and railing run in different orders. Construction makes an L4 object from the pinned lower-layer contracts that govern it; railing begins from an L4 object that exists and asks about it at the layers the question needs.
 
 ---
 
@@ -165,7 +171,7 @@ The canonical research tree keeps the interior physically flat: L6/, L5/, L4/, L
 
 ### 3. Contained architectures and analytic expansion
 
-An architecture may be contained at one 7LM layer operationally while questions about that architecture expand across 7LM epistemically. Operational ownership answers where the architecture is realized; analytic expansion answers which 7LM owner is needed to state the particular question or representation correctly.
+An architecture is contained at 7LM L4 operationally while questions about that architecture expand across 7LM epistemically. Operational ownership answers where the architecture is realized, and that is always L4; analytic expansion answers which 7LM owner is needed to state the particular question or representation correctly. The expansion begins only once that L4 containment is fixed.
 
 #### 3.1 OSI as an operating architecture
 
@@ -580,6 +586,8 @@ A toy, model, OSI stack, writing event, computation, manufactured thing, or full
 **[Research Note]** MOST IMPORTANT: THE CUT LIVES HERE
 
 **[Clarification]** Standing. The cut is the realization boundary: L3 and below specify what is admissible, exact, or engineerable; L4 is where resources are committed and an identifiable work product, measurement, execution, or failure is produced.
+
+**[Clarification]** Railing is anchored here. An object is railed only after its L4 containment is fixed, and every representation the inquiry produces at another layer names that L4 object. The anchor fixes identity, not maturity.
 
 #### In the case of:
 
