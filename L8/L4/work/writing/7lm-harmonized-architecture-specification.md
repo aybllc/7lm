@@ -120,6 +120,12 @@ An externally owned object is railed only through a local L4 record. Until work 
 
 The record is local work with the object, not the object. It names the bound version with its ownership tag, never becomes a copied substitute or a locally authored definition, and leaves the object owned at its source. The OSI case already follows this rule: the standards are bound at L7, and the stack as implemented, taught, tested, or operated here is the L4 anchor.
 
+Ingestion places a thing into the canonical topology by its definitions. A thing brought to the desk is taken in by asking each of its definitions the core question of each of the eight positions and filing what the definition names at the position whose question it answers: a distinction established before any admissible state, at L0; an admissible set within which work is done, at L1; an exact order, relation, or operation over that set, at L2; the alternatives, tolerances, and uncertainty of carrying it out, at L3; what is made, done, or recorded, at L4; interpretation, comparison, or judgment, at L5; what is kept as memory and history, at L6; and what stands at the forward face, at L7. The definitions are taken first, because 0 is the semantic origin, where the Semantic and Epistemic rails define the layers above.
+
+A definition is placed by what it names, read with its owner's meaning, and not by a number or a name it carries. A contained architecture taken in whole remains one L4 object; ingestion places what its definitions name and does not remap its numbering. A definition that answers two positions' questions names two representations, each filed at the lowest position where it can be stated correctly; where the two were not intended, the definition returns to its owner to be split. A position that receives nothing stays empty, as any canonical branch may, and the empty position is itself a finding: the thing does not need it, or a definition is missing.
+
+The placement is itself work and is recorded at L4; for an externally owned thing it is the local L4 record through which the thing is railed, and so its anchor. What does not place cleanly waits at research/review/ for the owner. Placements are kept by version at L6: a definition whose later version lands at a different position has changed what it names, which gives the L0 semantic-drift hypothesis a test without settling it.
+
 ---
 
 ## Structured Architecture Outline
@@ -606,6 +612,7 @@ Cross-layer activity cases
 | **Code** | Algorithmic/engineering representation can be L3; formal proof/model L2; execution, deployed bytes, storage, interfaces, and operational result L4. |
 | **Data** | Collected/stored instances and transformations are L4; engineering representation/precision L3; formal encoding may be L2; state categories L1; external source/lineage is L7 provenance; internal development history is L6; interpretation is L5. |
 | **External definition** | Owner remains external at L7 peering; source/version/authority/prior-art relation is L7 provenance; applicable legal/access conditions are L7 governance; internal use history is L6; interpretation is L5; no local L0 object exists unless this bounded thing authors a semantic version; it is railed only through a local L4 record of work with it, which is then the anchor. |
+| **Ingestion** | The thing's definitions are L0, locally authored or bound with their ownership tag; what each definition names is filed at the position whose question it answers; the placement record is L4 and, for an externally owned thing, the anchor; what does not place cleanly is L5 review; placements by version are L6 history; arrival, binding, and provenance are L7. |
 | **Publication** | Production is L4; scholarly/research meaning is L5; internal history is L6; provenance, public/legal governance, and the released publication object are L7. |
 
 **[Note]** Writing is L4 as work. An exemplar/model/thesis/file is made here; its research meaning may be L5 and its released publication may be L7.
@@ -924,6 +931,8 @@ Presence on the desk establishes nothing by itself. Provenance, custody, authori
 #### Standing rules
 
 A definition lives once, at its owner. L7 holds the boundary binding and provenance relation. The exact bound version may be carried inward with its immutable ownership tag, but it never becomes a copied substitute or locally authored definition.
+
+Intake is routed by definition. What arrives at the desk is routed by asking each of its definitions each position's question, as the architecture-wide ingestion rule states. Routing files what a definition names at its position; it does not move ownership, which binding keeps at the source, and like presence on the desk it establishes nothing by itself.
 
 To change an immutable external object, return to its owner. The repository using the object does not edit the peer-owned source.
 
