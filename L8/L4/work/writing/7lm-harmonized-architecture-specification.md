@@ -1,5 +1,5 @@
 <!-- Canonical Markdown form of the Seven-Layer Model (7LM) Harmonized Authoritative Architecture Specification,
-     version of 28 November 2026. This Markdown is the source; the .docx filed beside it is generated from the text
+     version of 19 December 2026. This Markdown is the source; the .docx filed beside it is generated from the text
      below this comment and reads back to it unchanged. The history of versions and changes is at
      L8/L6/history/specification-history.md. -->
 
@@ -9,13 +9,13 @@ Harmonized Authoritative Architecture Specification
 
 Canonical research directory topology and uniform layer information sheets
 
-*7LM Harmonized Authoritative Architecture Specification • 28 November 2026*
+*7LM Harmonized Authoritative Architecture Specification • 19 December 2026*
 
 > Authority\
 > This specification states the controlling 7LM research architecture: one canonical agnostic directory topology and one uniform information sheet for each layer. The structure, layer boundaries, directory prose, machine-metadata distinction, and stated rationales are authoritative for this research program. Capability branches may remain empty when unused; they remain part of the agnostic topology so a project can instantiate them without changing the architecture.
 
 Version\
-Version of 28 November 2026. The history of versions and changes is at L8/L6/history/specification-history.md in the scaffold repository.
+Version of 19 December 2026. The history of versions and changes is at L8/L6/history/specification-history.md in the scaffold repository.
 
 Self-description and machine-instruction rule\
 Every directory carries a local Layer 0 semantic description. In tree notation, /0 denotes that directory's local 0.md without drawing the file as a separate branch. The same directory separately carries machine-readable metadata for machine instructions, constraints, permissions, routing, validation, and lifecycle behavior. /0 carries human-readable meaning; metadata carries machine-actionable instruction. Neither replaces the other. This separation keeps semantic description distinct from machine operation.
@@ -108,7 +108,17 @@ A canonical branch may remain empty when unused. Presence in the agnostic topolo
 
 Directory metadata may enforce a machine rule, but it does not create the human semantic meaning carried by /0. Conversely, /0 does not substitute for machine instructions.
 
-Operational containment and analytic expansion are different relations. A complete architecture may remain owned at one 7LM layer while questions about its origin, justification, development, or effects generate representations at other 7LM layers. The contained architecture is not remapped merely because the inquiry expands.
+Operational containment and analytic expansion are different relations. A complete architecture remains owned at L4, where it is realized, while questions about its origin, justification, development, or effects generate representations at other 7LM layers. The contained architecture is not remapped merely because the inquiry expands.
+
+Railing is anchored at L4. An object is railed only after its L4 containment is fixed: the object as made, written, run, measured, instantiated, operated, or recorded is identified as one L4 object. Every representation the inquiry produces names that L4 object and is owned by the layer that can state it correctly. What has not been made or recorded has no L4 containment and is not railed; a meaning that exists only in the head is written down before it is railed.
+
+The anchor fixes identity, not maturity. A formalism that stops at L2 is anchored by its written record at L4; that record is the formalism as written, not a realization of what it describes, and earns the formalism no engineering standing at L3, no finding at L5, and no release at L7.
+
+Construction and railing run in different orders. Construction makes an L4 object from the pinned lower-layer contracts that govern it; railing begins from an L4 object that exists and asks about it at the layers the question needs.
+
+An externally owned object is railed only through a local L4 record. Until work done here with the object, such as writing, computation, experiment, teaching, or operation that uses it, is recorded at L4, the object is peered and not railed: it is bound at L7 and referenced inward with its immutable external-ownership tag, which carries its identity, and its binding history and interpretation stand at L6 and L5 as the peering rules place them. Once that record exists, the record is the anchor, and every representation the inquiry produces names it.
+
+The record is local work with the object, not the object. It names the bound version with its ownership tag, never becomes a copied substitute or a locally authored definition, and leaves the object owned at its source. The OSI case already follows this rule: the standards are bound at L7, and the stack as implemented, taught, tested, or operated here is the L4 anchor.
 
 ---
 
@@ -165,7 +175,7 @@ The canonical research tree keeps the interior physically flat: L6/, L5/, L4/, L
 
 ### 3. Contained architectures and analytic expansion
 
-An architecture may be contained at one 7LM layer operationally while questions about that architecture expand across 7LM epistemically. Operational ownership answers where the architecture is realized; analytic expansion answers which 7LM owner is needed to state the particular question or representation correctly.
+An architecture is contained at 7LM L4 operationally while questions about that architecture expand across 7LM epistemically. Operational ownership answers where the architecture is realized, and that is always L4; analytic expansion answers which 7LM owner is needed to state the particular question or representation correctly. The expansion begins only once that L4 containment is fixed.
 
 #### 3.1 OSI as an operating architecture
 
@@ -581,6 +591,8 @@ A toy, model, OSI stack, writing event, computation, manufactured thing, or full
 
 **[Clarification]** Standing. The cut is the realization boundary: L3 and below specify what is admissible, exact, or engineerable; L4 is where resources are committed and an identifiable work product, measurement, execution, or failure is produced.
 
+**[Clarification]** Railing is anchored here. An object is railed only after its L4 containment is fixed, and every representation the inquiry produces at another layer names that L4 object. The anchor fixes identity, not maturity.
+
 #### In the case of:
 
 Cross-layer activity cases
@@ -593,7 +605,7 @@ Cross-layer activity cases
 | Contained architecture (OSI) | Operationally, the full OSI L1-L7 architecture remains an L4 object. Questions about its origins, development, justification, standards history, or design constraints may be railed through other 7LM layers; this analytic expansion does not remap OSI layers to 7LM layers. |
 | **Code** | Algorithmic/engineering representation can be L3; formal proof/model L2; execution, deployed bytes, storage, interfaces, and operational result L4. |
 | **Data** | Collected/stored instances and transformations are L4; engineering representation/precision L3; formal encoding may be L2; state categories L1; external source/lineage is L7 provenance; internal development history is L6; interpretation is L5. |
-| **External definition** | Owner remains external at L7 peering; source/version/authority/prior-art relation is L7 provenance; applicable legal/access conditions are L7 governance; internal use history is L6; interpretation is L5; no local L0 object exists unless this bounded thing authors a semantic version. |
+| **External definition** | Owner remains external at L7 peering; source/version/authority/prior-art relation is L7 provenance; applicable legal/access conditions are L7 governance; internal use history is L6; interpretation is L5; no local L0 object exists unless this bounded thing authors a semantic version; it is railed only through a local L4 record of work with it, which is then the anchor. |
 | **Publication** | Production is L4; scholarly/research meaning is L5; internal history is L6; provenance, public/legal governance, and the released publication object are L7. |
 
 **[Note]** Writing is L4 as work. An exemplar/model/thesis/file is made here; its research meaning may be L5 and its released publication may be L7.
@@ -808,7 +820,7 @@ Public ingress is the natural peering position for externally owned, publicly av
 
 External definitions and inward interpretation
 
-A definition lives once at its owner. When 7LM does not author the definition, its exact version is bound at L7 peering and may be carried inward to receiving L0 and referenced at any needed layer with its immutable external-ownership tag intact. L7 provenance records source, version, authority, and prior-art relation; L7 governance records applicable public/legal/access conditions; L6 preserves binding history; L5 compares and interprets it. No receiving layer thereby becomes the definition's author.
+A definition lives once at its owner. When 7LM does not author the definition, its exact version is bound at L7 peering and may be carried inward to receiving L0 and referenced at any needed layer with its immutable external-ownership tag intact. L7 provenance records source, version, authority, and prior-art relation; L7 governance records applicable public/legal/access conditions; L6 preserves binding history; L5 compares and interprets it. No receiving layer thereby becomes the definition's author. It is railed only through a local L4 record of work with it, which is then the anchor; until then it is peered and not railed.
 
 #### Autonomous and Auditonomous: peering without semantic annexation
 
