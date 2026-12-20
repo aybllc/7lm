@@ -1,0 +1,156 @@
+# Definitions and distinctions
+
+**The list, started 2026-12-20.** One place to find every definition this object, the Seven-Layer Model, has authored or carries, and every distinction it draws: what each one is, in the words already written, and where those words stand.
+
+**Standing.** A list, and a start. It authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
+
+**Rail.** No row is assigned to a rail. Which of the four rails (Ontological, Semantic, Epistemic, Universality) owns a given distinction is unresolved and is stated here as unresolved, not filled by guess. The list stands at `L8/L0/` because it crosses the rails; a row that is assigned a rail is then filed at that rail's directory and referenced from here.
+
+## Definitions
+
+### Locally authored
+
+| Definition | Where |
+|---|---|
+| First is always 0 | `L8/L0/semantics/definitions/FIRST_IS_ALWAYS_0.md` |
+
+### Inherited controlled definitions
+
+Seventy-two rows in two tables, sixty-eight and four, carried at `L8/L0/semantics/definitions/0.md` under "Inherited controlled definitions". The rows are carried, not re-adjudicated; their status under the harmonized specification is undecided, row by row. The terms, in alphabetical order, with the meanings left where they stand:
+
+adjudication · agnostic · artifact · authority artifact · broader term · calibration · candidate owner · canonical · claim · composition · concept · consumer · contradiction · controlled vocabulary · controlling use · definition · definition status · domain · early merge · epistemic status · equivalence · failure · federation · fixed referent · harmonization · identity · immutable binding · inconsistency · integrity · interpretation · label · layer · layer owner · lexical change · live alternative · narrower term · ontology · owner · pin · pinned authority · provenance · provisional · quasi-synonym · ratification · recall · rejection · related term · routing · scale type · Scientific Desktop · scientific validity · scope · semantic authority · semantic mapping · semantics · similarity measure · source-scoped meaning · successor relation · supersession · synonym · syntax · taxonomy · tension · term · terminology · thesaurus · thesaurus union · type · USO · validation · value class · vocabulary
+
+### Terms the specification states in its own text
+
+The specification says what these terms are in its running text. None is filed as a definition at `L8/L0/semantics/definitions/`; listing one here does not file it.
+
+| Term | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| /0 | In tree notation, /0 denotes that directory's local 0.md without drawing the file as a separate branch. | Self-description and machine-instruction rule |
+| USO | The USO is the compartmentalized scientific interior that allows the components/representations of a bounded thing to occupy their correct layer without forcing the entire repository or corpus to share one maturity status. | Canonical Research Directory Topology |
+| L7, the desk | L7 is the desk: the current external surface where finished work, external bindings, provenance, governance, peering, and allications become addressable without moving their scientific meaning out of the USO. | Forward-face model |
+| L8 | L8 = USO, the bounded scientific object's interior: the research packet on the desk | Canonical Research Directory Topology |
+| allications | allications — the outward acts, of which publication is one | L7, Boundary / traversal rule |
+| Conversion | Any intellectual property to energy, or energy to intellectual property. | L4 conversion rule |
+| the cut | The cut is the realization boundary: L3 and below specify what is admissible, exact, or engineerable; L4 is where resources are committed and an identifiable work product, measurement, execution, or failure is produced. | L4 conversion rule |
+| the catch-all | research/review/ is also where everything awaiting the owner's review lands, however much of it there is. | L5, In the case of |
+| peer-1, object-1 | peer-1 identifies the external peer and object-1 identifies the bounded object exposed by that peer. | L7, Peer-object contract |
+
+### Reserved terms
+
+Preserved by the specification's Harmonization Record with their topology unadjudicated. They are not defined here.
+
+- origidity; certainty; intolerance
+- found; caught; naught
+- regress
+- corpus, as to the broader inherited term
+
+## Distinctions
+
+### The count and the names
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| ordinal / number | Ordinals are semantics; numbers are magnitudes; the relation between them is "is". | Seven-layer count and harmonization rule |
+| layer / numbered position | L7 is a magnitude, the position numbered 7, the eighth reached in traversal: numbered, not a layer. | Seven-layer count and harmonization rule |
+| count / position | L8 is a count, not a position: the interior's own zero over the seven layer zeros. | Seven-layer count and harmonization rule |
+| counted from 0 / counted from 1 | Peers are physical and are counted from 1 at L7/peering/: peer-1, object-1. The layers are counted from 0 … The two counts do not conflict. | Seven-layer count and harmonization rule |
+| a reading / a change | The envelope is a reading of that layout, not a change to it. | Seven-layer count and harmonization rule |
+| the term USO / the directory L8 | The term USO remains the name of the bounded scientific object's interior; the directory is L8, the research packet on the desk, a count and not a rank. | Harmonization Record |
+
+### Meaning, description, and the machine
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| human meaning / machine instruction | /0 carries human-readable meaning; metadata carries machine-actionable instruction. Neither replaces the other. | Self-description and machine-instruction rule |
+| description / prescription | Description does not become prescription merely because the structure can be traversed. | Direction rule |
+| architecture / implementation status | Architecture and implementation status are separate claims. | Originating architectural constraint |
+| capability / population | Presence in the agnostic topology establishes admissible capability, not mandatory population. | Architecture-wide dependency rules |
+| positions / what may be touched | The tree states positions; what any intelligence may write is not stated by the tree. | L7, Many intelligences at one face |
+
+### Whose definition it is
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| locally authored / externally owned | An externally owned definition is not copied into L0 merely to populate the directory. | L0, Boundary / traversal rule |
+| deference / truth, endorsement, authorship | This declared trust is not a claim that the definition is objectively true, not an endorsement of downstream claims, and not a transfer of authorship. | Contextual semantic route |
+| baseline / delta | The baseline and delta remain separately owned and overlaid rather than blended into a dual-owned definition. | Contextual semantic route |
+| one object's argument / another's | An argument about Autonomous cannot silently stand in for an argument about Auditonomous. | Contextual semantic route |
+| interpretation / ownership | L5 may interpret externally owned definitions, but interpretation does not transfer ownership of the peer definition into L0. | L5, Boundary / traversal rule |
+| a second work / the object | A second work inside a repository is not the object. | Exemplars as instantiated |
+
+### Topology and containment
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| physical siblinghood / semantic sequence | Physical siblinghood and semantic sequence are different relations: crossing L7 <-> L6 is a boundary/peering event, not filesystem nesting. | 2. Topology and traversal |
+| analytic view / filesystem nesting | These bundles are semantic and dependency views, not filesystem nesting and not mandatory traversal paths. | 2. Topology and traversal |
+| operational containment / analytic expansion | Operational containment and analytic expansion are different relations. | Architecture-wide dependency rules |
+| OSI L7 / 7LM L7 | OSI L7 is not 7LM L7, and the OSI layer numbers do not map onto the 7LM layer numbers. | 3.1 OSI as an operating architecture |
+| one subject / its several representations | Role remains decisive: an exact model may be L2, its engineering realization may be L3, the model as made or operated is L4, and its research meaning is L5. … Overlay does not collapse ownership or duplicate the whole book at every layer. | L4 conversion rule; Auditonomous academic-book traversal |
+
+### Between the layers
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| contract (L0) / admissible states (L1) | L0 establishes the local semantic/foundational contract; L1 establishes admissible states under that contract. | 2. Topology and traversal |
+| pedagogy / rail | System-level traversal/attachment pedagogy as a directory/function, without making Pedagogy a fifth rail. | L0, Owns / represents |
+| static possibility (L1) / operation (L2) | L1 establishes the admissible state space. Formal operation begins at L2. | L1, Boundary / traversal rule |
+| mathematical permission / engineering or empirical permission | Mathematical permission is not automatic engineering or empirical permission. | L1, State-space and claim boundaries |
+| stopping / rejection | The construction stops at the first unresolved required bridge. … That is not rejection. It is honest placement. | L1, Mathematical permission is not automatic scientific or engineering permission |
+| exact (L2) / tolerant (L3) | Engineering tolerance, numerical approximation, and numerical uncertainty belong to L3, not to L2 exact formal ownership. | L2, Boundary / traversal rule |
+| specified (L3) / realized (L4) | L3 owns engineering approximation and feasibility; it does not own the realized L4 output. | L3, Boundary / traversal rule |
+| writing / its meaning / its release | Writing belongs to L4 as performed work. Its research meaning belongs to L5; a released publication belongs to L7. | L4, Boundary / traversal rule |
+| result (L4) / conclusion (L5) | L4 does not authorize its own L5 interpretation and cannot flatten lower contracts into a convenience summary. | L4, Hard boundary |
+| consensus, authority / proof, measurement | Consensus, prose, authority, or usefulness cannot substitute for proof, measurement, or a lower-layer fact. | L5, Hard boundary |
+| scale or ladder / state space | A scale, a ladder, or a vocabulary of levels or statuses is semantics of layer 4 and up: as written it is an L4 object, and what it means is L5 discourse. It is not an L1 state space and not L2 mathematics. | L5, In the case of |
+| the record (L6) / the judgment (L5) | L6 records, preserves, and orients; it does not make the L5 research judgment or establish truth. | L6, Hard boundary |
+| Git history / scientific memory | Git history can support L6 reconstruction, but Git history and scientific memory/provenance are not the same object. | Git and scientific memory |
+| internal memory (L6) / external provenance (L7) | Internal reconstructable memory remains L6; external source, authority, prior art, and public provenance belong at L7/provenance/. | Harmonization Record |
+| integrity / no deletion | Integrity is enforced; no deletion is implied. | Git and scientific memory |
+| retirement / erasure | Retirement preserves the record rather than erasing it. | L6, Acceptance / boundary check |
+
+### At the face
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| exposure / direction | Public/private exposure and ingress/egress direction remain independent peering distinctions. | L7, Boundary / traversal rule |
+| peer / object | peer-1 identifies the external peer and object-1 identifies the bounded object exposed by that peer. | L7, Peer-object contract |
+| presence / validity | Presence, publication, copyright, patent status, custody, or provenance at L7 does not make an object valid, complete, true, or internally authored. … Presence on the desk establishes nothing by itself. | L7, Hard boundary; Forward-face model |
+| exposure / maturity | Material crossing outward may lose fidelity and may never gain scientific maturity merely by being exposed. | Forward-face model, Standing rules |
+| the six outward acts | One family, one place, the six senses kept distinct within it. … Saying something outward is neither releasing nor asking nor discharging a duty to notify. | L7, Directory prose and rationale |
+
+### The repository
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| README / documentation | README.md is where a reader starts; it is not the documentation. | Canonical Research Directory Topology |
+| repository infrastructure / layer | General repository infrastructure is not automatically a layer. | Canonical Research Directory Topology |
+
+### Distinctions carried in the inherited tables
+
+Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows, which are not re-adjudicated.
+
+- term / concept / definition / label
+- definition status / epistemic status
+- canonical / proven, validated, or universally true
+- integrity / truth
+- scientific validity / custody, hash, authority, internal consistency, provenance
+- validation / verification
+- identity / equivalence / semantic mapping
+- synonym / quasi-synonym / related term
+- contradiction / tension / inconsistency
+- adjudication / ratification
+- candidate owner / owner
+- rejection / failure / recall / supersession
+- supersession / a composition's choice
+- federation / thesaurus union
+- similarity measure / semantic authority
+
+## Open
+
+- Rail assignment of every distinction above: unresolved.
+- Whether any term the specification states in its own text is to be filed as a locally authored definition at `L8/L0/semantics/definitions/`: undecided; the owner's act.
+- USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
+- The sheets beneath `L7/` and `L8/` draw further distinctions in their "Does not hold" lists. They are not yet gathered here.
+- The list is not complete and does not say it is.
