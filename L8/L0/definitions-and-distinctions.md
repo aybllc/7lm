@@ -165,6 +165,21 @@ From the "Does not hold" lists of `L8/L1/state-space/0.md` and the four sheets a
 | a proof / a proof run | a proof-checking or test run as executed and its recorded outputs or failures — `L8/L4/work/computation/` | `L8/L2/formal-mathematics/proofs/0.md` |
 | a relation stated / a relation computed or measured | a relation as computed or measured — `L8/L4/work/` | `L8/L2/formal-mathematics/relations/0.md` |
 
+### What the Layer 3 sheets do not hold
+
+From the "Does not hold" lists of the four sheets at and beneath `L8/L3/engineering-mathematics/`, gathered 2026-12-22. The layer's own sheet, `L8/L3/0.md`, carries no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| a formula applied / its semantic reading | the semantic reading of a formula — `L8/L0/` ("Semantic reading remains L0") | `L8/L3/engineering-mathematics/0.md` |
+| a method / the standard it relies on | externally owned standards or source texts relied on by a method — bound through `L7/`, not copied here | `L8/L3/engineering-mathematics/0.md` |
+| an approximation / what it approximates | the exact relation itself — `L8/L2/formal-mathematics/relations/` … the exact operator or constructor being approximated — `L8/L2/formal-mathematics/operators/` | `L8/L3/engineering-mathematics/approximation/0.md` |
+| an approximation / its uncertainty / its tolerance | the uncertainty or error characterization of the approximation — `../uncertainty/` … the declared tolerance the approximation must meet — `../tolerances/` | `L8/L3/engineering-mathematics/approximation/0.md` |
+| an approximation / its realization | the computation, experiment, or writing that realizes the approximation — `L8/L4/work/` | `L8/L3/engineering-mathematics/approximation/0.md` |
+| a bound declared / a bound met | the test, run, or measurement showing whether a bound was met — `L8/L4/work/` | `L8/L3/engineering-mathematics/tolerances/0.md` |
+| exactness / uncertainty | the exact relation, whose exactness carries no engineering uncertainty — `L8/L2/formal-mathematics/relations/` | `L8/L3/engineering-mathematics/uncertainty/0.md` |
+| uncertainty characterized / an empirical figure | the measurement, run, or observation that produced an empirical figure — `L8/L4/work/` | `L8/L3/engineering-mathematics/uncertainty/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows, which are not re-adjudicated.
@@ -195,7 +210,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. Their meanings and their status are not examined here.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/`, `L8/L1/`, and `L8/L2/`. The sheets of `L8/L3/` through `L8/L6/` and of `L7/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L3/`. The sheets of `L8/L4/` through `L8/L6/` and of `L7/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The words were checked against the repository as it stood on 2026-12-22. A later change to the specification or a sheet is not reflected until the list is next refined.
 
