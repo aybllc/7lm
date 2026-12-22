@@ -2,7 +2,7 @@
 
 **The list, started 2026-12-20.** One place to find every definition this object, the Seven-Layer Model, has authored or carries, and every distinction it draws: what each one is, in the words already written, and where those words stand.
 
-**Standing.** A list, and a start. It authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
+**Standing.** A list, and a start. It authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. Where a table names a sheet instead of a section, the words are transcribed exactly from that sheet's "Does not hold" list. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
 
 **Rail.** No row is assigned to a rail. Which of the four rails (Ontological, Semantic, Epistemic, Universality) owns a given distinction is unresolved and is stated here as unresolved, not filled by guess. The list stands at `L8/L0/` because it crosses the rails; a row that is assigned a rail is then filed at that rail's directory and referenced from here.
 
@@ -127,6 +127,26 @@ Preserved by the specification's Harmonization Record with their topology unadju
 | README / documentation | README.md is where a reader starts; it is not the documentation. | Canonical Research Directory Topology |
 | repository infrastructure / layer | General repository infrastructure is not automatically a layer. | Canonical Research Directory Topology |
 
+### What the Layer 0 sheets do not hold
+
+From the "Does not hold" lists of the six sheets beneath `L8/L0/`, gathered 2026-12-22. Each line names a thing that looks as if it belongs at the sheet's directory and the path where it belongs. All six sheets also exclude externally owned definitions copied inward; that distinction is the row "locally authored / externally owned" above and is not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| a universality distinction / a proof of generality | Proofs or exact relations that would establish generality — `L8/L2/formal-mathematics/`. | `L8/L0/universality/0.md` |
+| a universality distinction / a conclusion about generality | Research conclusions about the object's generality — `L8/L5/research/`. | `L8/L0/universality/0.md` |
+| one object's pedagogy / a guide to the model | This directory explains how this one object is traversed and attached; a guide to the model as a whole is not any one object's L0 pedagogy. | `L8/L0/pedagogy/0.md` |
+| traversal pedagogy (L0) / the framing of an inquiry (L5) | Research interpretation, institutional debate, or pedagogical framing of an inquiry — `L8/L5/research/` | `L8/L0/pedagogy/0.md` |
+| an epistemic distinction / a research judgment | Research judgment, review, or findings about what is known — `L8/L5/research/`. | `L8/L0/epistemic/0.md` |
+| a versioned distinction / its history | Reconstructable development history and corrections beyond the versioned distinction itself — `L8/L6/history/`; superseded distinctions no longer current — `L8/L6/retired/`. | `L8/L0/epistemic/0.md` |
+| an ontological distinction / an admissible state | Admissible states, possibilities, or exclusions — `L8/L1/state-space/`. | `L8/L0/ontology/0.md` |
+| an ontological distinction / realized work | Realized work of any kind — `L8/L4/work/`. | `L8/L0/ontology/0.md` |
+| one rail / its neighbours | Ontological, epistemic, or universality distinctions — `L8/L0/ontology/`, `L8/L0/epistemic/`, `L8/L0/universality/`. | `L8/L0/semantics/0.md` |
+| local meaning / prior art | Prior art — `L7/provenance/prior-art/`. | `L8/L0/semantics/0.md` |
+| semantic reading / exact formula / applied formula | Exact formulas, relations, operators, or proofs — `L8/L2/formal-mathematics/`. … Applied, tolerant, adaptive, or engineering formulas — `L8/L3/engineering-mathematics/`. | `L8/L0/semantics/0.md` |
+| a definition / other semantic representation | Semantic representation that is not a definition — `L8/L0/semantics/`. | `L8/L0/semantics/definitions/0.md` |
+| a definition / a research claim | Research claims and thesis statements — `L8/L5/research/lanes/`. | `L8/L0/semantics/definitions/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows, which are not re-adjudicated.
@@ -147,10 +167,24 @@ Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by wh
 - federation / thesaurus union
 - similarity measure / semantic authority
 
+## Limitations
+
+What this list does not do, cannot establish, or has not reached.
+
+- It settles no meaning. The cited text controls, and a row here that differs from it is wrong.
+- It says nothing about whether any definition or distinction is true, valid, or complete. It records where words stand.
+- Which statements count as distinctions is a selection made in compiling the list. The owner has not adjudicated the selection.
+- The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
+- No distinction is assigned to a rail.
+- The inherited controlled definitions are listed by term only. Their meanings and their status are not examined here.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the six sheets beneath `L8/L0/`. The sheets of `L8/L1/` through `L8/L6/` and of `L7/` are not yet gathered, and the specification itself is not exhausted.
+- The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
+- The words were checked against the repository as it stood on 2026-12-22. A later change to the specification or a sheet is not reflected until the list is next refined.
+
 ## Open
 
-- Rail assignment of every distinction above: unresolved.
-- Whether any term the specification states in its own text is to be filed as a locally authored definition at `L8/L0/semantics/definitions/`: undecided; the owner's act.
+Awaiting the owner's decision.
+
+- Rail assignment of every distinction above.
+- Whether any term the specification states in its own text is to be filed as a locally authored definition at `L8/L0/semantics/definitions/`.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
-- The sheets beneath `L7/` and `L8/` draw further distinctions in their "Does not hold" lists. They are not yet gathered here.
-- The list is not complete and does not say it is.
