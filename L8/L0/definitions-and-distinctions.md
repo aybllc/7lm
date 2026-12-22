@@ -48,6 +48,14 @@ Preserved by the specification's Harmonization Record with their topology unadju
 - regress
 - corpus, as to the broader inherited term
 
+### Terms found in the sheets
+
+Terms met while gathering from the sheets, listed with where their words stand.
+
+| Term | The words, as the sheet has them | Sheet |
+|---|---|---|
+| peer | The specification uses the word peer for both this directory's participant positions and the L7 peering positions; this sheet states the two paths and does not adjudicate their relation. | `L8/L5/institution/peers/0.md` |
+
 ## The term test
 
 ### Term
@@ -174,6 +182,14 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 | certainty; intolerance | No decision | Ordinary words reserved as candidate L1 semantics. No special sense is stated, so the test cannot be applied. |
 | regress | No decision | Reserved as a holding concept. No sense is stated, so the test cannot be applied. |
 | corpus | Reject | For the released sense, the path `L7/allications/publications/` is the clearer wording. The broader inherited term has no stated sense and is not decided. |
+
+### The terms found in the sheets
+
+One term so far, accepted. Not applied.
+
+| Term | Decision | Reason |
+|---|---|---|
+| peer | Accept | One word names two things: a participant position at L5 and a bound external party at L7. Which is meant decides where a thing is filed, and the sheet says the relation is not adjudicated. |
 
 ## Distinctions
 
@@ -325,6 +341,24 @@ From the "Does not hold" lists of the four sheets at and beneath `L8/L4/work/`, 
 | data collected / its source / its history | External source or lineage of collected data — `L7/provenance/`; internal development history — `L8/L6/history/`. | `L8/L4/work/experiments/0.md` |
 | a document / a definition quoted in it | External definitions quoted in a document: "Owner remains external at L7 peering; source/version/authority/prior-art relation is L7 provenance; applicable legal/access conditions are L7 governance." | `L8/L4/work/writing/0.md` |
 
+### What the Layer 5 sheets do not hold
+
+From the "Does not hold" lists of the seven sheets beneath `L8/L5/`, gathered 2026-12-22. The layer's own sheet, `L8/L5/0.md`, carries no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| the research record / the participants | institutional participant positions — `L8/L5/institution/` | `L8/L5/research/0.md` |
+| a finding / what it rests on | the work and evidence a finding rests on — `L8/L4/work/` | `L8/L5/research/findings/0.md` |
+| a finding / its lane / its review | the line of inquiry that produced it — `L8/L5/research/lanes/` … the review, criticism, or audit of it — `L8/L5/research/review/` | `L8/L5/research/findings/0.md` |
+| a finding / a definition | a definition; a finding may fix what a definition's consequences are, but the definition stays at `L8/L0/semantics/definitions/` or, for a peer definition, at its `L7/peering/` binding | `L8/L5/research/findings/0.md` |
+| a current finding / a refuted one | refuted or superseded findings as retained history — `L8/L6/` | `L8/L5/research/findings/0.md` |
+| a finding / its released form | the released form of a finding — `L7/allications/publications/` | `L8/L5/research/findings/0.md` |
+| review / proof or measurement | proof or measurement; review cannot supply either — `L8/L2/formal-mathematics/`, `L8/L4/work/` | `L8/L5/research/review/0.md` |
+| a review / the reviewer's position | peer participant positions, including a reviewer's institutional position — `L8/L5/institution/peers/` | `L8/L5/research/review/0.md` |
+| participant positions / teaching | teaching as research meaning — owned at `L8/L5/` (layer sheet, Owns / represents); this directory holds only the participant positions | `L8/L5/institution/0.md` |
+| a forum realized / a forum exposed | a forum or chat interface as realized and operated — `L8/L4/work/`; as exposed — `L7/` | `L8/L5/institution/0.md` |
+| a participant peer / a bound peer | The specification uses the word peer for both this directory's participant positions and the L7 peering positions; this sheet states the two paths and does not adjudicate their relation. | `L8/L5/institution/peers/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows. Since the term test was applied, a row named below stands either in the tables at that sheet or in the retired set at `L8/L6/retired/term-test-2026-12-22/0.md`.
@@ -355,7 +389,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L4/`. The sheets of `L8/L5/`, `L8/L6/`, and of `L7/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L5/`. The sheets of `L8/L6/` and of `L7/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
@@ -371,5 +405,5 @@ Awaiting the owner's decision.
 - Whether "the methodology" in the definition of Term means the Seven-Layer Model.
 - Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
 - The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
-- Definitions owed under the term test: allications and origidity are coined and have none filed.
+- Definitions owed under the term test: allications and origidity are coined and have none filed. Peer is used in two senses, and no definition separates them.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
