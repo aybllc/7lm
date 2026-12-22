@@ -180,6 +180,21 @@ From the "Does not hold" lists of the four sheets at and beneath `L8/L3/engineer
 | exactness / uncertainty | the exact relation, whose exactness carries no engineering uncertainty — `L8/L2/formal-mathematics/relations/` | `L8/L3/engineering-mathematics/uncertainty/0.md` |
 | uncertainty characterized / an empirical figure | the measurement, run, or observation that produced an empirical figure — `L8/L4/work/` | `L8/L3/engineering-mathematics/uncertainty/0.md` |
 
+### What the Layer 4 sheets do not hold
+
+From the "Does not hold" lists of the four sheets at and beneath `L8/L4/work/`, gathered 2026-12-22. The layer's own sheet, `L8/L4/0.md`, carries no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| the work / its history | Internal version, correction, failure, and supersession history — `L8/L6/history/`; retired states — `L8/L6/retired/`. | `L8/L4/work/0.md` |
+| the work / what specifies it | Engineering method, tolerance, uncertainty, and approximation that specify the work — `L8/L3/engineering-mathematics/`. | `L8/L4/work/0.md` |
+| the bounded work / repository support | Generic repository support: "Infrastructure belongs at L4 only when it is the bounded work or conversion being made; generic repository support is not automatically a layer." | `L8/L4/work/0.md` |
+| computation as run / machine instructions | Machine instructions for this repository. Machine-readable metadata for realized work is described at `L8/L4/` and is not instantiated; this directory holds computation as run when there is any, not automation of the scaffold. | `L8/L4/work/computation/0.md` |
+| computation / writing / experiment | Writing and experiments as run — `L8/L4/work/writing/` and `L8/L4/work/experiments/`. | `L8/L4/work/computation/0.md` |
+| an experiment performed / its measurement design | Measurement design, engineering method, tolerance, uncertainty, and approximation — `L8/L3/engineering-mathematics/`. | `L8/L4/work/experiments/0.md` |
+| data collected / its source / its history | External source or lineage of collected data — `L7/provenance/`; internal development history — `L8/L6/history/`. | `L8/L4/work/experiments/0.md` |
+| a document / a definition quoted in it | External definitions quoted in a document: "Owner remains external at L7 peering; source/version/authority/prior-art relation is L7 provenance; applicable legal/access conditions are L7 governance." | `L8/L4/work/writing/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows, which are not re-adjudicated.
@@ -210,7 +225,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. Their meanings and their status are not examined here.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L3/`. The sheets of `L8/L4/` through `L8/L6/` and of `L7/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L4/`. The sheets of `L8/L5/`, `L8/L6/`, and of `L7/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The words were checked against the repository as it stood on 2026-12-22. A later change to the specification or a sheet is not reflected until the list is next refined.
 
