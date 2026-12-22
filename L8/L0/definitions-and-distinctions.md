@@ -2,7 +2,7 @@
 
 **The list, started 2026-12-20.** One place to find every definition this object, the Seven-Layer Model, has authored or carries, and every distinction it draws: what each one is, in the words already written, and where those words stand.
 
-**Standing.** A list, and a start. It authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. Where a table names a sheet instead of a section, the words are transcribed exactly from that sheet's "Does not hold" list. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
+**Standing.** A list, and a start. Apart from the term test, which carries the owner's definition of Term and this list's recommendations under it, it authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. Where a table names a sheet instead of a section, the words are transcribed exactly from that sheet's "Does not hold" list. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
 
 **Rail.** No row is assigned to a rail. Which of the four rails (Ontological, Semantic, Epistemic, Universality) owns a given distinction is unresolved and is stated here as unresolved, not filled by guess. The list stands at `L8/L0/` because it crosses the rails; a row that is assigned a rail is then filed at that rail's directory and referenced from here.
 
@@ -44,6 +44,133 @@ Preserved by the specification's Harmonization Record with their topology unadju
 - found; caught; naught
 - regress
 - corpus, as to the broader inherited term
+
+## The term test
+
+### Term
+
+A Term is a word or phrase that names a concept. The methodology defines every term it coins. Other words retain their ordinary meanings unless an ambiguity could reasonably change a professional’s conduct or an auditor’s finding and clearer wording or existing definitions cannot resolve it.
+
+The owner's words, given 2026-12-22. "The methodology" is read here as the Seven-Layer Model. The definition is not yet filed as its own file at `L8/L0/semantics/definitions/`.
+
+### How the test is applied
+
+Every term on this list is put to the definition above and receives one decision, with its reason.
+
+- **Accept.** The methodology coined it, as a new word or as an ordinary word given a sense its ordinary meaning does not supply; or it is an ordinary word whose ambiguity could reasonably change a professional's conduct or an auditor's finding, and neither clearer wording nor an existing definition resolves it. An accepted term must have a definition.
+- **Consolidate.** It names a concept that another term on the list already names. One entry stands.
+- **Reject.** It is an ordinary or borrowed word whose ordinary meaning or existing source definition serves. It is not a Term of this methodology and needs no entry. Where a rejected row carries a rule, the rule stands as a rule where it applies.
+
+Term itself passes: it is an ordinary word, but every decision below turns on it.
+
+The decisions are this list's recommendations under the owner's test. No row at `L8/L0/semantics/definitions/0.md` has been changed, removed, or merged; carrying a decision out is the owner's act.
+
+### The inherited controlled definitions
+
+Of the seventy-two inherited terms: 35 accepted, 3 consolidated, 34 rejected.
+
+| Term | Decision | Reason |
+|---|---|---|
+| adjudication | Accept | The act that fixes which meaning controls. Its ordinary sense omits the written record of the alternatives not selected, and an auditor checks for that record. |
+| agnostic | Accept | The sense here, capability held without endorsement, departs from the ordinary "holding no view". A reader acting on the ordinary sense could treat an empty branch as removable. |
+| artifact | Reject | The ordinary meaning in the field serves. Nothing a professional does turns on the row's added remark. |
+| authority artifact | Accept | Coined compound; its meaning cannot be read from its parts. |
+| broader term | Reject | Standard thesaurus vocabulary; existing definitions resolve it. Not used in the specification. |
+| calibration | Reject | Standard metrology term; the existing source definition resolves it. |
+| candidate owner | Accept | Coined. Whether candidacy counts as ownership changes who may correct an artifact. |
+| canonical | Accept | Ordinary readings include "proven" and "official". Here it means owner-designated only, and an auditor's finding turns on the difference. |
+| claim | Accept | What counts as a claim decides what must carry an epistemic status. The ordinary word does not say. |
+| composition | Accept | An ordinary word given a coined sense, an assembly at L7 whose choices stay local. Not used in the specification; whether it is still current is the owner's call. |
+| concept | Accept | The definition of Term rests on it. Without it that definition is not closed. |
+| consumer | Reject | The ordinary meaning serves. The duty to name and not repair is a rule, and stands as a rule where it applies. |
+| contradiction | Reject | The ordinary logical meaning serves. |
+| controlled vocabulary | Reject | Standard term in information science; existing definitions resolve it. |
+| controlling use | Accept | Coined. It decides which recorded meaning governs a named scope. |
+| definition | Accept | The directory for definitions and the definition of Term both depend on what a definition is. |
+| definition status | Accept | Coined axis. It must be kept apart from epistemic status, and an auditor records each separately. |
+| domain | Reject | The row carries two ordinary senses, and context settles which is meant. |
+| early merge | Accept | Coined name for a prohibited act. A professional must be able to recognize it to avoid it. |
+| epistemic status | Accept | Coined axis. Every claim carries one, so its meaning has to be fixed. |
+| equivalence | Accept | Whether two expressions may be substituted is a finding. The ordinary word is used loosely for identity. |
+| failure | Reject | The ordinary meaning serves; the source definition is there where precision is wanted. |
+| federation | Reject | The row itself marks it a project analogy; clearer wording replaces it. Not used in the specification. |
+| fixed referent | Reject | Borrowed from PROV-DM, where it is defined. Not coined here and not used in the specification. |
+| harmonization | Accept | Names the act that produced the specification and its record. The row records that no source defines it. |
+| identity | Accept | Two senses share the word: a relation between names, and a property of an instance. One row holds both; they should stand as two entries. |
+| immutable binding | Accept | Coined. "Never edited in place" is a duty an auditor tests. |
+| inconsistency | Reject | The ordinary logical meaning serves. |
+| integrity | Accept | The row gives the security sense. The specification's check enforces a different thing under the same word, and the existing definition does not resolve which is meant. |
+| interpretation | Reject | The ordinary meaning serves. The row's second clause is a rule of inference, not a meaning. |
+| label | Reject | The ordinary meaning serves. That a label is not a definition is a rule. |
+| layer | Accept | An ordinary word, but here L0 through L6 only. L7 is numbered and not a layer, and a reader acting on the ordinary sense would miscount. |
+| layer owner | Accept | Coined. It decides where a representation is filed. |
+| lexical change | Accept | Coined. It decides whether a change needs recording. The row refers to "this list" of the prior scaffold, so its scope needs restating. |
+| live alternative | Accept | Coined. It forbids sending a meaning that was not selected to history. |
+| narrower term | Reject | Standard thesaurus vocabulary; existing definitions resolve it. Not used in the specification. |
+| ontology | Accept | The row gives the information-science sense. The Ontological rail may mean something else, and the existing definition does not settle what is filed at that rail. |
+| owner | Accept | Only the owner may correct an artifact. Who that is governs conduct throughout. |
+| pin | Accept | A coined sense of an ordinary word. The specification relies on "pinned" throughout. |
+| pinned authority | Consolidate | Into pin. It is an authority bound by a pin; the phrase adds a rule, not a second concept. |
+| provenance | Accept | The specification separates it from internal memory and from Git history. The ordinary word covers all three. |
+| provisional | Reject | The ordinary meaning serves. It is a value of definition status, not a separate concept. |
+| quasi-synonym | Reject | Standard thesaurus vocabulary; existing definitions resolve it. Not used in the specification. |
+| ratification | Accept | "Ratified" is a disposition in the Harmonization Record. It fixes status and not truth, which the ordinary word does not say. |
+| recall | Reject | The ordinary meaning serves. Not used in the specification. |
+| rejection | Reject | The ordinary meaning serves. Its difference from failure, recall, and supersession is carried by those words' own meanings. |
+| related term | Reject | Standard thesaurus vocabulary; existing definitions resolve it. Not used in the specification. |
+| routing | Reject | The ordinary meaning serves. The row describes a procedure of the prior scaffold. |
+| scale type | Reject | Standard measurement term; existing definitions resolve it. |
+| Scientific Desktop | Consolidate | Into L7, the desk. The Harmonization Record keeps it as a historical mnemonic for the position L7 now names. |
+| scientific validity | Accept | The row says what does not supply it: custody, a hash, authority, consistency, provenance. An auditor's finding turns on exactly that. |
+| scope | Reject | The ordinary meaning serves. |
+| semantic authority | Accept | Coined. It is never acquired by use, mapping, similarity, or custody, and conduct at ingress depends on that. |
+| semantic mapping | Reject | Borrowed, with its own source definition. The scaffold's addition, that it establishes no identity, is a rule. |
+| semantics | Accept | The row gives the language sense. The specification also calls ordinals "semantics" and names a Semantic rail, and the existing definition does not cover those uses. |
+| similarity measure | Reject | The ordinary meaning serves. That it never creates semantic authority is a rule. |
+| source-scoped meaning | Accept | Coined. It forbids merging competing meanings. |
+| successor relation | Reject | Borrowed from PROV-DM, where it is defined. Not used in the specification. |
+| supersession | Accept | "Superseded" is a disposition. A composition's choice is never supersession, which the ordinary word would allow. |
+| synonym | Reject | The ordinary meaning serves. |
+| syntax | Reject | The ordinary meaning serves. Not used in the specification. |
+| taxonomy | Reject | Standard term; existing definitions resolve it. Not used in the specification. |
+| tension | Accept | The ordinary sense is vague. Here it is a recorded finding distinct from contradiction, and an auditor chooses between the two. |
+| term | Consolidate | Into Term, as defined above. One concept; the row's point, that a term is the sign and not the meaning, is kept as a note. |
+| terminology | Reject | The ordinary meaning serves; the row itself records that no source definition was found. |
+| thesaurus | Reject | Standard term; existing definitions resolve it. Not used in the specification. |
+| thesaurus union | Reject | Describes an act in ordinary words. Not used in the specification. |
+| type | Reject | The ordinary meaning serves. The row's second clause is a rule. |
+| USO | Accept | Coined. Its two statements are to be consolidated into one; which stands is the owner's decision. |
+| validation | Reject | The existing ISO definition resolves it, including its difference from verification. |
+| value class | Accept | Coined, and the methodology defines what it coins. Not used in the specification. |
+| vocabulary | Reject | Standard term; existing definitions resolve it. |
+
+### The terms the specification states in its own text
+
+Of the nine: 8 accepted, 1 rejected.
+
+| Term | Decision | Reason |
+|---|---|---|
+| /0 | Accept | Coined notation; no ordinary reading supplies it. |
+| USO | Accept | Coined; see the inherited row above. |
+| L7, the desk | Accept | Coined names for one position. Surface, Forward Face, Desktop, and desk are consolidated under it. |
+| L8 | Accept | Coined. It is a count and not a position, which no ordinary reading supplies. USO names the interior and L8 the directory; the Harmonization Record keeps both. |
+| allications | Accept | A coined word. No definition is filed for it, so under the rule one is owed. |
+| Conversion | Accept | An ordinary word given a coined sense: intellectual property to energy, or energy to intellectual property. |
+| the cut | Accept | Coined name for the realization boundary. |
+| the catch-all | Reject | An ordinary phrase. The path `L8/L5/research/review/` is the clearer wording. |
+| peer-1, object-1 | Accept | Coined notation. It names two concepts, peer and object, and each needs its own entry. |
+
+### The reserved terms
+
+Two entries are accepted, one is rejected in part, and two cannot be decided because no sense is stated for them.
+
+| Term | Decision | Reason |
+|---|---|---|
+| origidity | Accept | A coined word, so the methodology must define it. It is reserved with no stated meaning; the definition is owed. |
+| found; caught; naught | Accept | Ordinary words given stated roles: the observer role, the zero state, the empty or settled state. The ordinary meanings would mislead. |
+| certainty; intolerance | No decision | Ordinary words reserved as candidate L1 semantics. No special sense is stated, so the test cannot be applied. |
+| regress | No decision | Reserved as a holding concept. No sense is stated, so the test cannot be applied. |
+| corpus | Reject | For the released sense, the path `L7/allications/publications/` is the clearer wording. The broader inherited term has no stated sense and is not decided. |
 
 ## Distinctions
 
@@ -227,6 +354,8 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. Their meanings and their status are not examined here.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L4/`. The sheets of `L8/L5/`, `L8/L6/`, and of `L7/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
+- The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
+- A decision under the term test is a recommendation. It changes no inherited row and removes nothing.
 - The words were checked against the repository as it stood on 2026-12-22. A later change to the specification or a sheet is not reflected until the list is next refined.
 
 ## Open
@@ -235,4 +364,7 @@ Awaiting the owner's decision.
 
 - Rail assignment of every distinction above.
 - Whether any term the specification states in its own text is to be filed as a locally authored definition at `L8/L0/semantics/definitions/`.
+- Whether the definition of Term is to be filed as its own file at `L8/L0/semantics/definitions/`, and whether "the methodology" means the Seven-Layer Model.
+- Whether each decision under the term test is to be carried out on the inherited rows.
+- Definitions owed under the term test: allications and origidity are coined and have none filed.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
