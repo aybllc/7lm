@@ -147,6 +147,24 @@ From the "Does not hold" lists of the six sheets beneath `L8/L0/`, gathered 2026
 | a definition / other semantic representation | Semantic representation that is not a definition — `L8/L0/semantics/`. | `L8/L0/semantics/definitions/0.md` |
 | a definition / a research claim | Research claims and thesis statements — `L8/L5/research/lanes/`. | `L8/L0/semantics/definitions/0.md` |
 
+### What the Layer 1 and Layer 2 sheets do not hold
+
+From the "Does not hold" lists of `L8/L1/state-space/0.md` and the four sheets at and beneath `L8/L2/formal-mathematics/`, gathered 2026-12-22. The layers' own sheets, `L8/L1/0.md` and `L8/L2/0.md`, carry no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| an admitted state / whether it is warranted | research judgment about whether an admitted state is scientifically warranted — `L8/L5/research/` | `L8/L1/state-space/0.md` |
+| the current state space / a superseded version | superseded state-space versions kept as internal history — `L8/L6/` | `L8/L1/state-space/0.md` |
+| a local state space / an externally owned one | externally owned state-space definitions; these remain owned by their source and are bound through the L7 boundary (`L7/peering/`) rather than copied here | `L8/L1/state-space/0.md` |
+| reserved / placed | the reserved terms "origidity; certainty; intolerance" — reserved as candidate L1 semantics with topology unadjudicated; this directory is not their home | `L8/L1/state-space/0.md` |
+| a symbol / its meaning | semantic and foundational meaning of the symbols — `L8/L0/semantics/` and `L8/L0/semantics/definitions/` | `L8/L2/formal-mathematics/0.md` |
+| a formal result / what it means | research interpretation of what a formal result means — `L8/L5/research/` | `L8/L2/formal-mathematics/0.md` |
+| operator / relation / proof | the exact relations the operators preserve or induce — `L8/L2/formal-mathematics/relations/` … proofs that an operator has its stated properties, and the obligations left open — `L8/L2/formal-mathematics/proofs/` | `L8/L2/formal-mathematics/operators/0.md` |
+| an operator defined / an operator run | an operator as executed, deployed, or run — `L8/L4/work/computation/` | `L8/L2/formal-mathematics/operators/0.md` |
+| a proof / a numerical check | a numerical check, simulation, or error bound offered in place of a proof — `L8/L3/engineering-mathematics/` | `L8/L2/formal-mathematics/proofs/0.md` |
+| a proof / a proof run | a proof-checking or test run as executed and its recorded outputs or failures — `L8/L4/work/computation/` | `L8/L2/formal-mathematics/proofs/0.md` |
+| a relation stated / a relation computed or measured | a relation as computed or measured — `L8/L4/work/` | `L8/L2/formal-mathematics/relations/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows, which are not re-adjudicated.
@@ -177,7 +195,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. Their meanings and their status are not examined here.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the six sheets beneath `L8/L0/`. The sheets of `L8/L1/` through `L8/L6/` and of `L7/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/`, `L8/L1/`, and `L8/L2/`. The sheets of `L8/L3/` through `L8/L6/` and of `L7/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The words were checked against the repository as it stood on 2026-12-22. A later change to the specification or a sheet is not reflected until the list is next refined.
 
