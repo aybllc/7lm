@@ -2,7 +2,7 @@
 
 **The list, started 2026-12-20.** One place to find every definition this object, the Seven-Layer Model, has authored or carries, and every distinction it draws: what each one is, in the words already written, and where those words stand.
 
-**Standing.** A list, and a start. Apart from the term test, which carries the owner's definition of Term and this list's recommendations under it, it authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. Where a table names a sheet instead of a section, the words are transcribed exactly from that sheet's "Does not hold" list. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
+**Standing.** A list, and a start. Apart from the term test, which carries the owner's definition of Term and this list's recommendations under it, it authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here, except the definition of Term, quoted where the term test applies it. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. Where a table names a sheet instead of a section, the words are transcribed exactly from that sheet's "Does not hold" list. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
 
 **Rail.** No row is assigned to a rail. Which of the four rails (Ontological, Semantic, Epistemic, Universality) owns a given distinction is unresolved and is stated here as unresolved, not filled by guess. The list stands at `L8/L0/` because it crosses the rails; a row that is assigned a rail is then filed at that rail's directory and referenced from here.
 
@@ -13,12 +13,15 @@
 | Definition | Where |
 |---|---|
 | First is always 0 | `L8/L0/semantics/definitions/FIRST_IS_ALWAYS_0.md` |
+| Term | `L8/L0/semantics/definitions/TERM.md` |
 
 ### Inherited controlled definitions
 
-Seventy-two rows in two tables, sixty-eight and four, carried at `L8/L0/semantics/definitions/0.md` under "Inherited controlled definitions". The rows are carried, not re-adjudicated; their status under the harmonized specification is undecided, row by row. The terms, in alphabetical order, with the meanings left where they stand:
+Thirty-five rows stand at `L8/L0/semantics/definitions/0.md` under "Inherited controlled definitions", thirty-four in the first table and one in the second. They are what remains of seventy-two inherited rows after the term test was applied on 2026-12-22; the rows that stand are unchanged, word for word. The terms, in alphabetical order, with the meanings left where they stand:
 
-adjudication · agnostic · artifact · authority artifact · broader term · calibration · candidate owner · canonical · claim · composition · concept · consumer · contradiction · controlled vocabulary · controlling use · definition · definition status · domain · early merge · epistemic status · equivalence · failure · federation · fixed referent · harmonization · identity · immutable binding · inconsistency · integrity · interpretation · label · layer · layer owner · lexical change · live alternative · narrower term · ontology · owner · pin · pinned authority · provenance · provisional · quasi-synonym · ratification · recall · rejection · related term · routing · scale type · Scientific Desktop · scientific validity · scope · semantic authority · semantic mapping · semantics · similarity measure · source-scoped meaning · successor relation · supersession · synonym · syntax · taxonomy · tension · term · terminology · thesaurus · thesaurus union · type · USO · validation · value class · vocabulary
+adjudication · agnostic · authority artifact · candidate owner · canonical · claim · composition · concept · controlling use · definition · definition status · early merge · epistemic status · equivalence · harmonization · identity · immutable binding · integrity · layer · layer owner · lexical change · live alternative · ontology · owner · pin · provenance · ratification · scientific validity · semantic authority · semantics · source-scoped meaning · supersession · tension · USO · value class
+
+Thirty-seven rows were retired under the term test and stand verbatim, each with its decision and reason, at `L8/L6/retired/term-test-2026-12-22/0.md`.
 
 ### Terms the specification states in its own text
 
@@ -51,7 +54,7 @@ Preserved by the specification's Harmonization Record with their topology unadju
 
 A Term is a word or phrase that names a concept. The methodology defines every term it coins. Other words retain their ordinary meanings unless an ambiguity could reasonably change a professional’s conduct or an auditor’s finding and clearer wording or existing definitions cannot resolve it.
 
-The owner's words, given 2026-12-22. "The methodology" is read here as the Seven-Layer Model. The definition is not yet filed as its own file at `L8/L0/semantics/definitions/`.
+The owner's words, given 2026-12-22, and filed at `L8/L0/semantics/definitions/TERM.md`. "The methodology" is read here as the Seven-Layer Model.
 
 ### How the test is applied
 
@@ -63,11 +66,11 @@ Every term on this list is put to the definition above and receives one decision
 
 Term itself passes: it is an ordinary word, but every decision below turns on it.
 
-The decisions are this list's recommendations under the owner's test. No row at `L8/L0/semantics/definitions/0.md` has been changed, removed, or merged; carrying a decision out is the owner's act.
+The decisions are this list's recommendations under the owner's test. On the owner's instruction of 2026-12-22 the decisions on the inherited rows were applied: the thirty-seven rows rejected or consolidated were retired to `L8/L6/retired/term-test-2026-12-22/0.md`, and the thirty-five accepted rows stand unchanged. The record is `L8/L6/history/term-test-2026-12-22.md`. The decisions on the specification's own terms and on the reserved terms are not applied; they would need the specification's text changed.
 
 ### The inherited controlled definitions
 
-Of the seventy-two inherited terms: 35 accepted, 3 consolidated, 34 rejected.
+Of the seventy-two inherited terms: 35 accepted, 3 consolidated, 34 rejected. Applied 2026-12-22.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -146,7 +149,7 @@ Of the seventy-two inherited terms: 35 accepted, 3 consolidated, 34 rejected.
 
 ### The terms the specification states in its own text
 
-Of the nine: 8 accepted, 1 rejected.
+Of the nine: 8 accepted, 1 rejected. Not applied.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -324,7 +327,7 @@ From the "Does not hold" lists of the four sheets at and beneath `L8/L4/work/`, 
 
 ### Distinctions carried in the inherited tables
 
-Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows, which are not re-adjudicated.
+Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows. Since the term test was applied, a row named below stands either in the tables at that sheet or in the retired set at `L8/L6/retired/term-test-2026-12-22/0.md`.
 
 - term / concept / definition / label
 - definition status / epistemic status
@@ -351,11 +354,12 @@ What this list does not do, cannot establish, or has not reached.
 - Which statements count as distinctions is a selection made in compiling the list. The owner has not adjudicated the selection.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
-- The inherited controlled definitions are listed by term only. Their meanings and their status are not examined here.
+- The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L4/`. The sheets of `L8/L5/`, `L8/L6/`, and of `L7/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
-- A decision under the term test is a recommendation. It changes no inherited row and removes nothing.
+- A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
+- Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-22. A later change to the specification or a sheet is not reflected until the list is next refined.
 
 ## Open
@@ -364,7 +368,8 @@ Awaiting the owner's decision.
 
 - Rail assignment of every distinction above.
 - Whether any term the specification states in its own text is to be filed as a locally authored definition at `L8/L0/semantics/definitions/`.
-- Whether the definition of Term is to be filed as its own file at `L8/L0/semantics/definitions/`, and whether "the methodology" means the Seven-Layer Model.
-- Whether each decision under the term test is to be carried out on the inherited rows.
+- Whether "the methodology" in the definition of Term means the Seven-Layer Model.
+- Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
+- The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
 - Definitions owed under the term test: allications and origidity are coined and have none filed.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
