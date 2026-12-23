@@ -103,6 +103,10 @@ Terms the specification uses that are not in the table above, listed with where 
 | analytic view | The arrows, groupings, and visual bands in this outline indicate traversal, dependency, or analytic view; they do not create child-directory containment. | 2. Topology and traversal |
 | analytic expansion | analytic expansion answers which 7LM owner is needed to state the particular question or representation correctly | 3. Contained architectures and analytic expansion |
 | interior | L6 through L0 are the scientific interior. | 2. Topology and traversal |
+| machine metadata | The same directory separately carries machine-readable metadata for machine instructions, constraints, permissions, routing, validation, and lifecycle behavior. | Self-description and machine-instruction rule |
+| intelligence | the bounded object can meet any number of intelligences at once, a person, an institution, a standards body, another repository, an archive, a model session, an orchestrator, each at its own numbered peer position | L7, Many intelligences at one face |
+| orchestrator | It states no rule about what any intelligence, a person, a session, a model, or an orchestrator, may or may not touch. | Canonical Research Directory Topology |
+| claim space | unobserved or unengineered capability cannot be silently promoted downward into the foundational or physical claim space | Observable science is bounded without forbidding speculation |
 
 ### Terms found in the sheets
 
@@ -241,7 +245,7 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 
 ### The further terms the specification uses
 
-Of the thirty-seven: 13 accepted, 8 consolidated, 16 rejected. Not applied.
+Of the forty-one: 15 accepted, 8 consolidated, 18 rejected. Not applied.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -282,6 +286,10 @@ Of the thirty-seven: 13 accepted, 8 consolidated, 16 rejected. Not applied.
 | analytic view | Consolidate | Into rail, in its sense of a route across layers. Section 3.3 is headed "Nested analytic views" and calls them "selectable analytic rails". |
 | analytic expansion | Consolidate | Into rail, in its sense of the act. The specification uses it for questions "railed through other 7LM layers". Its contrast with operational containment is kept as a distinction. |
 | interior | Consolidate | Into USO, which the specification states as the scientific interior. Both name L0 through L6. |
+| machine metadata | Accept | An ordinary phrase given a sense of its own: here metadata instructs machines, where the ordinary sense only describes. A reader acting on the ordinary sense could put meaning in it, or miss that it binds. The specification says what it is; whether that is to be filed as a definition is open. |
+| intelligence | Accept | An ordinary word given a sense of its own: whatever can meet the object at a peer position, an archive or an institution included, which the ordinary sense would leave out. The specification leaves open what one may touch or write, so whoever writes that rule must know what counts. It overlaps peer. No definition is filed, so one is owed. |
+| orchestrator | Reject | An ordinary word in computing, used only as an example of an intelligence. |
+| claim space | Reject | Used once, and clearer wording is at hand: claims about foundations and physical claims. Claim itself stands with a definition. |
 
 ### The terms found in the sheets
 
@@ -574,7 +582,7 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
-- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them machine metadata, orchestrator, and claim space, are not yet tested.
+- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them library, ledger, and register, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
@@ -589,7 +597,7 @@ Awaiting the owner's decision.
 - Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
 - The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
 - Whether the standing row pin is wide enough. It names a binding in L7 to an external authority artifact, while the specification also has the object "pin lower-layer contracts" of its own.
-- Definitions owed under the term test: allications, origidity, rail, bounded object, gate, peering, handoff, maturity, contract, intellectual property, energy, and semantic drift have none filed. Peer is used in two senses, and no definition separates them.
+- Definitions owed under the term test: allications, origidity, rail, bounded object, gate, peering, handoff, maturity, contract, intellectual property, energy, semantic drift, and intelligence have none filed. Peer is used in two senses, and no definition separates them.
 - Whether "bounded thing" and "bounded scientific object" name the same concept as "bounded object". The specification uses all three and does not say.
 - Whether "intellectual property" and "intellectual object", both used of Conversion at L4, name the same concept.
 - Whether "its engineering realization may be L3", in the L4 conversion rule, is to stand. The cut, in the same section, is "the realization boundary" and places realized work at L4.
