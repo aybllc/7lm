@@ -67,6 +67,10 @@ Terms the specification uses that are not in the table above, listed with where 
 | gate, at L0 | A rail may remain sparse or gate-only when no local representation has been authored. | L0, Output |
 | gate, at L2 | relations, functions, operators, gates, constructors, carriers, transition systems | L2, Owns / represents |
 | Auditonomous | Auditonomous owns L0/semantics/definitions/AUDITONOMOUS_DEFINITION.md, the local delta over the bound Autonomous root. | Exemplars as instantiated |
+| ingress, egress | A source object's L0 definition is an L7 egress object at its boundary; to us it is L7 ingress directed to our L0. | Contextual semantic route |
+| external-ownership tag | Every internal representation that uses it carries the exact bound version with an immutable external-ownership tag: object identity, owner, source layer, version, and ingress binding. | Contextual semantic route |
+| bundle | These bundles are semantic and dependency views, not filesystem nesting and not mandatory traversal paths. | 2. Topology and traversal |
+| exemplar | What follows documents the two exemplars as they stand, including what is not yet as this specification states. | Exemplars as instantiated |
 
 ### Terms found in the sheets
 
@@ -205,7 +209,7 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 
 ### The further terms the specification uses
 
-Of the eight: 3 accepted, 2 consolidated, 3 rejected. Not applied.
+Of the twelve: 4 accepted, 3 consolidated, 5 rejected. Not applied.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -217,6 +221,10 @@ Of the eight: 3 accepted, 2 consolidated, 3 rejected. Not applied.
 | binding | Consolidate | Into immutable binding, which stands with a definition, as does pin. The specification's binding is exact and is replaced, never changed, which is the concept those rows name. |
 | gate | Accept | An ordinary word given a sense of its own at L0, where a rail may be "gate-only" and metadata may carry a "gate status". What either allows is not stated. The gates at L2 are the ordinary formal kind and need no entry. No definition is filed for the L0 sense, so one is owed. |
 | Auditonomous | Reject | A coined word, but not this methodology's to define. It belongs to another object, and the specification says that object holds the definition. A definition lives once, at its owner. |
+| ingress, egress | Reject | Ordinary words for entering and leaving, and the ordinary meaning serves: one object is egress where it leaves and ingress where it arrives. The rule that peer-owned ingress is not edited or deleted stands as a rule. |
+| external-ownership tag | Accept | The methodology's own phrase for a set of five named items. A tag that lacks one of them would be an auditor's finding. The specification says what the tag contains; whether that is to be filed as a definition is open. |
+| bundle | Consolidate | Into rail, in its sense of a route across layers. Section 3.3 calls these same bundles "selectable analytic rails". |
+| exemplar | Reject | An ordinary word for a worked example. The specification says which two it means where it documents them. |
 
 ### The terms found in the sheets
 
@@ -509,7 +517,7 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
-- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them ingress and egress, external-ownership tag, bundle, and exemplar, are not yet tested.
+- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them peering, containment, semantic deference, and baseline and delta, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
