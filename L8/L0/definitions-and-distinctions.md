@@ -392,6 +392,23 @@ From the "Does not hold" lists of the five sheets at and beneath `L7/provenance/
 | an antecedent identified / anticipation judged | the comparison, interpretation, or judgment about whether the antecedent anticipates the local work — `L8/L5/research/` | `L7/provenance/prior-art/0.md` |
 | a source's identity / the source itself | the source text or object itself — when bound, `L7/peering/public/ingress/peer-1/object-1/` or `L7/peering/private/ingress/peer-1/object-1/` (NO EDIT, NO DELETE); otherwise it stays with its owner | `L7/provenance/sources/0.md` |
 
+### What the L7 governance sheets do not hold
+
+From the "Does not hold" lists of the seven sheets at and beneath `L7/governance/`, gathered 2026-12-23. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| a condition / when it was applied | the internal history of when a condition was applied or changed — `L8/L6/history/` | `L7/governance/0.md` |
+| a condition / a scientific judgment | any scientific judgment about the object — `L8/L5/research/` | `L7/governance/0.md` |
+| access / exposure | whether the object is publicly or privately held — `L7/peering/public/` and `L7/peering/private/` | `L7/governance/access/0.md` |
+| access / licence | licence terms that follow from the access route — `L7/governance/licensing/` | `L7/governance/access/0.md` |
+| what is barred / who may access / what is permitted | who may access the object — `L7/governance/access/` … what is affirmatively permitted — `L7/governance/permissions/` | `L7/governance/controlled/0.md` |
+| a restriction / the condition it derives from | the copyright, licence, or patent condition from which the restriction derives — `L7/governance/copyright/`, `L7/governance/licensing/`, `L7/governance/patents/` | `L7/governance/controlled/0.md` |
+| a licence instrument / the condition it imposes | a licence instrument itself, when one is held — `L7/governance/licensing/`; the condition it imposes is stated here | `L7/governance/copyright/0.md` |
+| copyright / represented authority | who owns or speaks for the object as a matter of authority — `L7/provenance/authority/` | `L7/governance/copyright/0.md` |
+| a licence / copyright ownership | copyright ownership as such — `L7/governance/copyright/` | `L7/governance/licensing/0.md` |
+| a licence / a permission for one use | explicit permissions granted for a particular use, disclosure, or exchange — `L7/governance/permissions/` | `L7/governance/licensing/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows. Since the term test was applied, a row named below stands either in the tables at that sheet or in the retired set at `L8/L6/retired/term-test-2026-12-22/0.md`.
@@ -422,7 +439,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`. The sheets of `L7/governance/`, `L7/peering/`, and `L7/allications/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/` and `L7/governance/`. The sheets of `L7/peering/` and `L7/allications/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
