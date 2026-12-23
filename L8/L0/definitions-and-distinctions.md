@@ -89,6 +89,11 @@ Terms the specification uses that are not in the table above, listed with where 
 | capability, of a thing | unobserved or unengineered capability cannot be silently promoted downward into the foundational or physical claim space | Observable science is bounded without forbidding speculation |
 | realization, at L4 | IP-to-energy realization: writing, models, toys, computation, code execution, experiments, integration, transport, deployment, operation, and manufacturing. | L4, Owns / represents |
 | realization, at L3 | an exact model may be L2, its engineering realization may be L3, the model as made or operated is L4 | L4 conversion rule |
+| state space | Directory for admissible and excluded states, dimensions, invariants, identity conditions, and static compatibility. | L1, Directory prose and rationale |
+| package, what governs the work | Provides one place for the performed event without flattening the L3-L0 package that governs it. | L4, Directory prose and rationale |
+| package, what is released | Outward release: approved L6-backed packages. | L7, Directional inputs |
+| promotion | It does not receive a free promotion into realizable propulsion. | Mathematical permission is not automatic scientific or engineering permission |
+| warrant | Keeps warrant for exact claims inspectable and separate from the claim’s notation or later numerical realization. | L2, Directory prose and rationale |
 
 ### Terms found in the sheets
 
@@ -227,7 +232,7 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 
 ### The further terms the specification uses
 
-Of the twenty-five: 10 accepted, 5 consolidated, 10 rejected. Not applied.
+Of the twenty-nine: 10 accepted, 5 consolidated, 14 rejected. Not applied.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -256,6 +261,10 @@ Of the twenty-five: 10 accepted, 5 consolidated, 10 rejected. Not applied.
 | invariant | Reject | A standard mathematical word whose ordinary meaning, what must stay unchanged, serves. |
 | capability | Reject | An ordinary word. The sense that belongs to the topology is carried by agnostic, which stands with a definition; the other use is the ordinary one. |
 | realization | Consolidate | Into Conversion, whose first half, intellectual property to energy, it names. One passage speaks of an "engineering realization" at L3, although the cut places realization at L4; that is noted under Open. |
+| state space | Reject | A standard term. In some fields it takes in the operations as well as the states; the specification rules that out in plain words, since formal operation begins at L2. |
+| package | Reject | An ordinary word used for two things, and the specification has clearer wording for each: the pinned L3-L0 contracts, and the released publication object. What makes a package "approved" and "L6-backed" is a separate gap, noted under Open. |
+| promotion | Reject | An ordinary word for being raised in standing. What is raised is maturity, which is accepted above. |
+| warrant | Reject | An ordinary word for what justifies a claim; for an exact claim the specification says it is proof or derivation. |
 
 ### The terms found in the sheets
 
@@ -548,7 +557,7 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
-- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them state space, package, promotion, and warrant, are not yet tested.
+- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them intellectual property, energy, semantic drift, and the board, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
@@ -565,5 +574,6 @@ Awaiting the owner's decision.
 - Definitions owed under the term test: allications, origidity, rail, bounded object, gate, peering, handoff, maturity, and contract have none filed. Peer is used in two senses, and no definition separates them.
 - Whether "bounded thing" and "bounded scientific object" name the same concept as "bounded object". The specification uses all three and does not say.
 - Whether "its engineering realization may be L3", in the L4 conversion rule, is to stand. The cut, in the same section, is "the realization boundary" and places realized work at L4.
+- What makes a package "approved" and "L6-backed" for outward release, at L7, Directional inputs. The specification does not say who approves or what the backing must be.
 - Where a standing surface is held: a site, an account, an exposed interface, a repository page. The sheet `L7/allications/0.md` says no position in the current topology holds them.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
