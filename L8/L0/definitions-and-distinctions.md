@@ -48,6 +48,21 @@ Preserved by the specification's Harmonization Record with their topology unadju
 - regress
 - corpus, as to the broader inherited term
 
+### Further terms the specification uses
+
+Terms the specification relies on without filing or plainly stating a definition, listed with where their words stand. A term used in more than one way has a row for each.
+
+| Term | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| rail, a division of L0 | Ontological, Semantic, Epistemic, and Universality rail boundaries for this object. | L0, Owns / represents |
+| rail, a route across layers | These are selectable analytic rails, not new containers and not a requirement that every inquiry traverse every layer. | 3.3 Nested analytic views |
+| rail, the act | the inquiry may rail the OSI object across the 7LM architecture | 3.2 OSI as an object of inquiry |
+| bounded object, this one | Layer 0 container for the bounded object’s locally authored foundational and rail representation. | L0, Directory prose and rationale |
+| bounded object, a peer's | object-1 identifies the bounded object exposed by that peer. The object may be a document, database, foreign/federated data endpoint, or repository. | L7, Peer-object contract |
+| sheet, a directory's | The documentation is the sheets, one 0.md per directory, and this specification. | Canonical Research Directory Topology |
+| sheet, a layer's | The principal L0-L7 sheets and the explicit rules in this record control. | Harmonization Record |
+| packet | Read the bounded object as one packet. | Seven-layer count and harmonization rule |
+
 ### Terms found in the sheets
 
 Terms met while gathering from the sheets, listed with where their words stand.
@@ -182,6 +197,17 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 | certainty; intolerance | No decision | Ordinary words reserved as candidate L1 semantics. No special sense is stated, so the test cannot be applied. |
 | regress | No decision | Reserved as a holding concept. No sense is stated, so the test cannot be applied. |
 | corpus | Reject | For the released sense, the path `L7/allications/publications/` is the clearer wording. The broader inherited term has no stated sense and is not decided. |
+
+### The further terms the specification uses
+
+Of the four: 2 accepted, 2 rejected. Not applied.
+
+| Term | Decision | Reason |
+|---|---|---|
+| rail | Accept | An ordinary word given a sense of its own, and used three ways: a division of L0, an analytic route across layers, and the act of taking an object across them. Which is meant decides whether something is filed or only traced. No definition is filed, so one is owed. |
+| bounded object | Accept | The methodology's own phrase, on which its statements of ownership rest. It names both the object this architecture is applied to and an object a peer exposes, and taking one for the other would misplace ownership. No definition is filed, so one is owed. |
+| sheet | Reject | An ordinary word for an information sheet. It is used two ways, but the specification's own wording already tells them apart: the principal layer sheets, and a directory's `0.md`. |
+| packet | Reject | A figure for what other terms already name: L8, and the bounded object. The specification says the packet reading changes no position, no count, and no path, so no conduct or finding turns on it. |
 
 ### The terms found in the sheets
 
@@ -474,7 +500,7 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
-- The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
+- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them forward face, binding, gate, and Auditonomous, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
@@ -488,6 +514,7 @@ Awaiting the owner's decision.
 - Whether "the methodology" in the definition of Term means the Seven-Layer Model.
 - Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
 - The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
-- Definitions owed under the term test: allications and origidity are coined and have none filed. Peer is used in two senses, and no definition separates them.
+- Definitions owed under the term test: allications, origidity, rail, and bounded object have none filed. Peer is used in two senses, and no definition separates them.
+- Whether "bounded thing" and "bounded scientific object" name the same concept as "bounded object". The specification uses all three and does not say.
 - Where a standing surface is held: a site, an account, an exposed interface, a repository page. The sheet `L7/allications/0.md` says no position in the current topology holds them.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
