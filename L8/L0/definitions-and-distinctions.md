@@ -82,6 +82,13 @@ Terms the specification uses that are not in the table above, listed with where 
 | handoff, between layers | claim only what the completed handoffs have earned | Observable science is bounded without forbidding speculation |
 | semantic origin | 0 is the semantic origin, where the Semantic and Epistemic rails define the layers above | Seven-layer count and harmonization rule |
 | maturity | Engineering feasibility must be earned at L3, realized work at L4, and scientific interpretation at L5. Packaging or publicity at L7 never promotes maturity by itself. | Observable science is bounded without forbidding speculation |
+| contract, what one layer gives the next | An L1 state-space contract defining what L2 may represent and operate upon. | L1, Output |
+| contract, a written statement | Harmonization removes stale duplicate contracts but preserves unique research notes | Harmonization Record |
+| invariant | Find the first layer where the invariant or contract fails. | 7LM is a dependency and fault-containment architecture |
+| capability, of the topology | Presence in the agnostic topology establishes admissible capability, not mandatory population. | Architecture-wide dependency rules |
+| capability, of a thing | unobserved or unengineered capability cannot be silently promoted downward into the foundational or physical claim space | Observable science is bounded without forbidding speculation |
+| realization, at L4 | IP-to-energy realization: writing, models, toys, computation, code execution, experiments, integration, transport, deployment, operation, and manufacturing. | L4, Owns / represents |
+| realization, at L3 | an exact model may be L2, its engineering realization may be L3, the model as made or operated is L4 | L4 conversion rule |
 
 ### Terms found in the sheets
 
@@ -220,7 +227,7 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 
 ### The further terms the specification uses
 
-Of the twenty-one: 9 accepted, 4 consolidated, 8 rejected. Not applied.
+Of the twenty-five: 10 accepted, 5 consolidated, 10 rejected. Not applied.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -245,6 +252,10 @@ Of the twenty-one: 9 accepted, 4 consolidated, 8 rejected. Not applied.
 | handoff | Accept | An ordinary word, used both between objects and between layers. A claim may go only as far as its completed handoffs, and the specification does not say what completes one, so an auditor's finding could turn on it. No definition is filed, so one is owed. |
 | semantic origin | Consolidate | Into First is always 0, the filed definition, which already says that 0 is the semantic origin. |
 | maturity | Accept | An ordinary word given a sense of its own: what an object has earned layer by layer. A claim may be no broader than its maturity, and it is not the same as epistemic status, which records how well a claim is supported. No definition is filed, so one is owed. |
+| contract | Accept | An ordinary word given a sense of its own: what one layer fixes for the next to rely on. The ordinary sense, an agreement between parties, could mislead a professional, above all beside licensing and permissions at L7. The debugging rule turns on which contract fails. No definition is filed, so one is owed. |
+| invariant | Reject | A standard mathematical word whose ordinary meaning, what must stay unchanged, serves. |
+| capability | Reject | An ordinary word. The sense that belongs to the topology is carried by agnostic, which stands with a definition; the other use is the ordinary one. |
+| realization | Consolidate | Into Conversion, whose first half, intellectual property to energy, it names. One passage speaks of an "engineering realization" at L3, although the cut places realization at L4; that is noted under Open. |
 
 ### The terms found in the sheets
 
@@ -537,7 +548,7 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
-- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them contract, invariant, capability, and realization, are not yet tested.
+- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them state space, package, promotion, and warrant, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
@@ -551,7 +562,8 @@ Awaiting the owner's decision.
 - Whether "the methodology" in the definition of Term means the Seven-Layer Model.
 - Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
 - The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
-- Definitions owed under the term test: allications, origidity, rail, bounded object, gate, peering, handoff, and maturity have none filed. Peer is used in two senses, and no definition separates them.
+- Definitions owed under the term test: allications, origidity, rail, bounded object, gate, peering, handoff, maturity, and contract have none filed. Peer is used in two senses, and no definition separates them.
 - Whether "bounded thing" and "bounded scientific object" name the same concept as "bounded object". The specification uses all three and does not say.
+- Whether "its engineering realization may be L3", in the L4 conversion rule, is to stand. The cut, in the same section, is "the realization boundary" and places realized work at L4.
 - Where a standing surface is held: a site, an account, an exposed interface, a repository page. The sheet `L7/allications/0.md` says no position in the current topology holds them.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
