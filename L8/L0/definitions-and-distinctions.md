@@ -359,6 +359,22 @@ From the "Does not hold" lists of the seven sheets beneath `L8/L5/`, gathered 20
 | a forum realized / a forum exposed | a forum or chat interface as realized and operated — `L8/L4/work/`; as exposed — `L7/` | `L8/L5/institution/0.md` |
 | a participant peer / a bound peer | The specification uses the word peer for both this directory's participant positions and the L7 peering positions; this sheet states the two paths and does not adjudicate their relation. | `L8/L5/institution/peers/0.md` |
 
+### What the Layer 6 sheets do not hold
+
+From the "Does not hold" lists of the three sheets beneath `L8/L6/`, gathered 2026-12-23. The layer's own sheet, `L8/L6/0.md`, carries no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| history / a retired state | Retired or superseded internal states and bindings that are no longer current — `L8/L6/retired/` | `L8/L6/history/0.md` |
+| referencing a source / owning it | A history record may reference a source; the reference resolves to `L7/` and is not re-owned here. | `L8/L6/history/0.md` |
+| a commit identifier / the memory | Git records repository change events; a commit identifier in a record here is an orientation pointer, not the scientific memory. The memory is the record. | `L8/L6/history/0.md` |
+| material from outside / material already inside | material arriving from outside the object, a memo from the public included — `L7/peering/public/ingress/` or `L7/peering/private/ingress/` | `L8/L6/in/0.md` |
+| incoming memory / work awaiting review | work awaiting the owner's review — `L8/L5/research/review/` | `L8/L6/in/0.md` |
+| a record to be written / a record once written | records of prior states, corrections, and failures once written — `L8/L6/history/` | `L8/L6/in/0.md` |
+| a retired binding / an active one | Active peer bindings — `L7/peering/`. | `L8/L6/retired/0.md` |
+| a superseded specification / the current one | The superseded draft and the retired prior version here do not control anything. | `L8/L6/retired/0.md` |
+| a retained prior sheet / a gate | A `0.md` beneath this directory that is not at the root of a retired set is a retained prior state, not a gate. | `L8/L6/retired/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows. Since the term test was applied, a row named below stands either in the tables at that sheet or in the retired set at `L8/L6/retired/term-test-2026-12-22/0.md`.
@@ -389,12 +405,12 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L5/`. The sheets of `L8/L6/` and of `L7/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/`. The sheets of `L7/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
-- The words were checked against the repository as it stood on 2026-12-22. A later change to the specification or a sheet is not reflected until the list is next refined.
+- The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
 
 ## Open
 
