@@ -324,8 +324,10 @@ One term so far, accepted. Not applied.
 |---|---|---|
 | human meaning / machine instruction | /0 carries human-readable meaning; metadata carries machine-actionable instruction. Neither replaces the other. | Self-description and machine-instruction rule |
 | description / prescription | Description does not become prescription merely because the structure can be traversed. | Direction rule |
+| hypothesis / settled rule | The hypothesis remains open to testing rather than being promoted to a settled rule. | L0, Research Note |
 | architecture / implementation status | Architecture and implementation status are separate claims. | Originating architectural constraint |
 | capability / population | Presence in the agnostic topology establishes admissible capability, not mandatory population. | Architecture-wide dependency rules |
+| unused / removed | Unused now does not mean removed. | Canonical Research Directory Topology |
 | positions / what may be touched | The tree states positions; what any intelligence may write is not stated by the tree. | L7, Many intelligences at one face |
 | automation supported / automation in use | Machine-readable metadata may support automation, but the architecture does not assume that automation has been enabled or validated. | Forward-face model, Standing rules |
 
@@ -336,6 +338,7 @@ One term so far, accepted. Not applied.
 | locally authored / externally owned | An externally owned definition is not copied into L0 merely to populate the directory. | L0, Boundary / traversal rule |
 | deference / truth, endorsement, authorship | This declared trust is not a claim that the definition is objectively true, not an endorsement of downstream claims, and not a transfer of authorship. | Contextual semantic route |
 | baseline / delta | The baseline and delta remain separately owned and overlaid rather than blended into a dual-owned definition. | Contextual semantic route |
+| agreement stated / agreement manufactured | state and freeze the narrowest reasonable agreement shared across exact, independently bound standards definitions … It must not manufacture consensus where sources materially disagree | Contextual semantic route |
 | one object's argument / another's | An argument about Autonomous cannot silently stand in for an argument about Auditonomous. | Contextual semantic route |
 | interpretation / ownership | L5 may interpret externally owned definitions, but interpretation does not transfer ownership of the peer definition into L0. | L5, Boundary / traversal rule |
 | a second work / the object | A second work inside a repository is not the object. | Exemplars as instantiated |
@@ -357,8 +360,10 @@ One term so far, accepted. Not applied.
 | contract (L0) / admissible states (L1) | L0 establishes the local semantic/foundational contract; L1 establishes admissible states under that contract. | 2. Topology and traversal |
 | pedagogy / rail | System-level traversal/attachment pedagogy as a directory/function, without making Pedagogy a fifth rail. | L0, Owns / represents |
 | correcting one layer / rewriting another | A correction at one layer does not silently rewrite another layer. | Architecture-wide dependency rules |
+| revising a lower layer / reinterpreting it in place | If a higher-layer object requires different lower-layer meaning, the lower-layer dependency is revised explicitly rather than reinterpreted in place. | Architecture-wide dependency rules |
 | static possibility (L1) / operation (L2) | L1 establishes the admissible state space. Formal operation begins at L2. | L1, Boundary / traversal rule |
 | mathematical permission / engineering or empirical permission | Mathematical permission is not automatic engineering or empirical permission. | L1, State-space and claim boundaries |
+| speculation / claim | Hypotheses may be created and mathematically explored. … The discipline is that unobserved or unengineered capability cannot be silently promoted downward into the foundational or physical claim space. | Observable science is bounded without forbidding speculation |
 | stopping / rejection | The construction stops at the first unresolved required bridge. … That is not rejection. It is honest placement. | L1, Mathematical permission is not automatic scientific or engineering permission |
 | exact (L2) / tolerant (L3) | Engineering tolerance, numerical approximation, and numerical uncertainty belong to L3, not to L2 exact formal ownership. | L2, Boundary / traversal rule |
 | specified (L3) / realized (L4) | L3 owns engineering approximation and feasibility; it does not own the realized L4 output. | L3, Boundary / traversal rule |
@@ -382,6 +387,7 @@ One term so far, accepted. Not applied.
 | exposure / direction | Public/private exposure and ingress/egress direction remain independent peering distinctions. | L7, Boundary / traversal rule |
 | peer / object | peer-1 identifies the external peer and object-1 identifies the bounded object exposed by that peer. | L7, Peer-object contract |
 | presence / validity | Presence, publication, copyright, patent status, custody, or provenance at L7 does not make an object valid, complete, true, or internally authored. … Presence on the desk establishes nothing by itself. | L7, Hard boundary; Forward-face model |
+| governance (L7) / scientific judgment (L5) | L7 governance concerns the external/public legal and access relation, not scientific judgment. | L5, In the case of |
 | exposure / maturity | Material crossing outward may lose fidelity and may never gain scientific maturity merely by being exposed. | Forward-face model, Standing rules |
 | provenance / custody / authority / copyright / patent / permission / consistency / publication | Provenance, custody, authority, copyright, patent status, permissions, internal consistency, and publication each answer different questions; none of them alone establishes scientific truth. | Forward-face model |
 | the six pairs at the desk | Conceptual distinctions include consumer <-> product; customer <-> service; request <-> response; need <-> offer; incoming object <-> outgoing object; and private custody <-> public exchange. | Forward-face model |
@@ -594,7 +600,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered. The specification was searched by script for sentences that draw a contrast, and each one found was read; those judged to repeat a listed row were left out, and a contrast worded another way may have been missed.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. No other term the specification coins or uses in its own way is known to be missing, but one may have been overlooked.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
