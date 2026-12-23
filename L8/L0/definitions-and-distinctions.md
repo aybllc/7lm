@@ -71,6 +71,12 @@ Terms the specification uses that are not in the table above, listed with where 
 | external-ownership tag | Every internal representation that uses it carries the exact bound version with an immutable external-ownership tag: object identity, owner, source layer, version, and ingress binding. | Contextual semantic route |
 | bundle | These bundles are semantic and dependency views, not filesystem nesting and not mandatory traversal paths. | 2. Topology and traversal |
 | exemplar | What follows documents the two exemplars as they stand, including what is not yet as this specification states. | Exemplars as instantiated |
+| peering, with a peer | Directory for relationships to externally owned peers and the bounded objects exchanged with them. | L7, Directory prose and rationale |
+| peering, the L7 and L6 crossing | crossing L7 <-> L6 is a boundary/peering event, not filesystem nesting. | 2. Topology and traversal |
+| operational containment | A complete architecture may remain owned at one 7LM layer while questions about its origin, justification, development, or effects generate representations at other 7LM layers. | Architecture-wide dependency rules |
+| fault containment | Its practical debugging rule is to find the first layer at which the required invariant, evidence relation, or handoff fails, then return the correction to that owner. | 1. Purpose and controlling method |
+| semantic deference | the receiver intentionally takes the owner's exact bound definition as authoritative for what the owner means and does not re-prove or locally redefine that meaning | Contextual semantic route |
+| baseline, delta | Auditonomous consumes the pinned Autonomous consensus baseline and authors the Auditonomous difference as an explicit local delta. | Contextual semantic route |
 
 ### Terms found in the sheets
 
@@ -209,7 +215,7 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 
 ### The further terms the specification uses
 
-Of the twelve: 4 accepted, 3 consolidated, 5 rejected. Not applied.
+Of the seventeen: 7 accepted, 3 consolidated, 7 rejected. Not applied.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -225,6 +231,11 @@ Of the twelve: 4 accepted, 3 consolidated, 5 rejected. Not applied.
 | external-ownership tag | Accept | The methodology's own phrase for a set of five named items. A tag that lacks one of them would be an auditor's finding. The specification says what the tag contains; whether that is to be filed as a definition is open. |
 | bundle | Consolidate | Into rail, in its sense of a route across layers. Section 3.3 calls these same bundles "selectable analytic rails". |
 | exemplar | Reject | An ordinary word for a worked example. The specification says which two it means where it documents them. |
+| peering | Accept | A networking word given a sense of its own: the relation to externally owned peers. The specification also calls the crossing between L7 and L6 a peering event, and that crossing is within one object. Which is meant decides whether the rules for peer-owned material apply. No definition is filed, so one is owed, together with peer. |
+| operational containment | Accept | The methodology's own phrase. It keeps a whole architecture with one layer while questions about it reach others; without it, an architecture could be remapped by mistake. The specification says what it is; whether that is to be filed as a definition is open. |
+| fault containment | Reject | An engineering phrase whose ordinary meaning, keeping a fault from spreading, serves. The debugging rule stands as a rule. |
+| semantic deference | Accept | The methodology's own phrase for the receiver's side of semantic authority. An auditor could otherwise read it as endorsement. The specification says what it is; whether that is to be filed as a definition is open. |
+| baseline, delta | Reject | Ordinary words for an agreed starting point and the difference from it. That the two stay separately owned stands as a rule. |
 
 ### The terms found in the sheets
 
@@ -517,7 +528,7 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
-- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them peering, containment, semantic deference, and baseline and delta, are not yet tested.
+- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them traversal, handoff, semantic origin, and maturity, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
@@ -531,7 +542,7 @@ Awaiting the owner's decision.
 - Whether "the methodology" in the definition of Term means the Seven-Layer Model.
 - Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
 - The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
-- Definitions owed under the term test: allications, origidity, rail, bounded object, and gate have none filed. Peer is used in two senses, and no definition separates them.
+- Definitions owed under the term test: allications, origidity, rail, bounded object, gate, and peering have none filed. Peer is used in two senses, and no definition separates them.
 - Whether "bounded thing" and "bounded scientific object" name the same concept as "bounded object". The specification uses all three and does not say.
 - Where a standing surface is held: a site, an account, an exposed interface, a repository page. The sheet `L7/allications/0.md` says no position in the current topology holds them.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
