@@ -77,6 +77,11 @@ Terms the specification uses that are not in the table above, listed with where 
 | fault containment | Its practical debugging rule is to find the first layer at which the required invariant, evidence relation, or handoff fails, then return the correction to that owner. | 1. Purpose and controlling method |
 | semantic deference | the receiver intentionally takes the owner's exact bound definition as authoritative for what the owner means and does not re-prove or locally redefine that meaning | Contextual semantic route |
 | baseline, delta | Auditonomous consumes the pinned Autonomous consensus baseline and authors the Auditonomous difference as an explicit local delta. | Contextual semantic route |
+| traversal | it participates in traversal but is not an eighth interior dependency layer | Seven-layer count and harmonization rule |
+| handoff, between objects | A cross-object claim requires an explicit named relation or handoff. | Contextual semantic route |
+| handoff, between layers | claim only what the completed handoffs have earned | Observable science is bounded without forbidding speculation |
+| semantic origin | 0 is the semantic origin, where the Semantic and Epistemic rails define the layers above | Seven-layer count and harmonization rule |
+| maturity | Engineering feasibility must be earned at L3, realized work at L4, and scientific interpretation at L5. Packaging or publicity at L7 never promotes maturity by itself. | Observable science is bounded without forbidding speculation |
 
 ### Terms found in the sheets
 
@@ -215,7 +220,7 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 
 ### The further terms the specification uses
 
-Of the seventeen: 7 accepted, 3 consolidated, 7 rejected. Not applied.
+Of the twenty-one: 9 accepted, 4 consolidated, 8 rejected. Not applied.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -236,6 +241,10 @@ Of the seventeen: 7 accepted, 3 consolidated, 7 rejected. Not applied.
 | fault containment | Reject | An engineering phrase whose ordinary meaning, keeping a fault from spreading, serves. The debugging rule stands as a rule. |
 | semantic deference | Accept | The methodology's own phrase for the receiver's side of semantic authority. An auditor could otherwise read it as endorsement. The specification says what it is; whether that is to be filed as a definition is open. |
 | baseline, delta | Reject | Ordinary words for an agreed starting point and the difference from it. That the two stay separately owned stands as a rule. |
+| traversal | Reject | An ordinary word for passing through the layers in order. Which way to go is stated as a rule: construction from L0 outward, inspection from L7 inward. |
+| handoff | Accept | An ordinary word, used both between objects and between layers. A claim may go only as far as its completed handoffs, and the specification does not say what completes one, so an auditor's finding could turn on it. No definition is filed, so one is owed. |
+| semantic origin | Consolidate | Into First is always 0, the filed definition, which already says that 0 is the semantic origin. |
+| maturity | Accept | An ordinary word given a sense of its own: what an object has earned layer by layer. A claim may be no broader than its maturity, and it is not the same as epistemic status, which records how well a claim is supported. No definition is filed, so one is owed. |
 
 ### The terms found in the sheets
 
@@ -528,7 +537,7 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
-- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them traversal, handoff, semantic origin, and maturity, are not yet tested.
+- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them contract, invariant, capability, and realization, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
@@ -542,7 +551,7 @@ Awaiting the owner's decision.
 - Whether "the methodology" in the definition of Term means the Seven-Layer Model.
 - Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
 - The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
-- Definitions owed under the term test: allications, origidity, rail, bounded object, gate, and peering have none filed. Peer is used in two senses, and no definition separates them.
+- Definitions owed under the term test: allications, origidity, rail, bounded object, gate, peering, handoff, and maturity have none filed. Peer is used in two senses, and no definition separates them.
 - Whether "bounded thing" and "bounded scientific object" name the same concept as "bounded object". The specification uses all three and does not say.
 - Where a standing surface is held: a site, an account, an exposed interface, a repository page. The sheet `L7/allications/0.md` says no position in the current topology holds them.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
