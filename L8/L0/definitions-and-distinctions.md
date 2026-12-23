@@ -409,6 +409,22 @@ From the "Does not hold" lists of the seven sheets at and beneath `L7/governance
 | a licence / copyright ownership | copyright ownership as such — `L7/governance/copyright/` | `L7/governance/licensing/0.md` |
 | a licence / a permission for one use | explicit permissions granted for a particular use, disclosure, or exchange — `L7/governance/permissions/` | `L7/governance/licensing/0.md` |
 
+### What the L7 peering sheets do not hold
+
+From the "Does not hold" lists of the fifteen sheets at and beneath `L7/peering/`, gathered 2026-12-23. The private and public sheets repeat many of each other's lines; a line that stands on several sheets is listed once, from one of them. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| an exchange with a peer / a release | the released publication object — L7/allications/publications/ | `L7/peering/0.md` |
+| the external relation / the scientific meaning | L7 owns the external relation, not the lower-layer scientific meaning. | `L7/peering/0.md` |
+| public / private | non-public exposure or custody — L7/peering/private/ | `L7/peering/public/0.md` |
+| a private exchange / what keeps it private | restrictions, permissions, and access conditions that keep the exchange non-public — L7/governance/controlled/, L7/governance/permissions/, L7/governance/access/ | `L7/peering/private/egress/0.md` |
+| an outgoing package / its internal memory | the package's internal memory — L8/L6/ | `L7/peering/private/egress/0.md` |
+| outbound / inbound | inbound material — L7/peering/public/ingress/ | `L7/peering/public/egress/0.md` |
+| a definition exposed / the definition owned | the definition being exposed, which lives once at its owner — L8/L0/semantics/definitions/ when this repository is the author | `L7/peering/public/egress/0.md` |
+| a peer's identity / its represented authority | represented source/owner authority — L7/provenance/authority/ | `L7/peering/public/ingress/peer-1/0.md` |
+| a binding / a substitute | a substitute for the owner's object: "it never becomes a copied substitute or locally authored definition" | `L7/peering/public/ingress/peer-1/object-1/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows. Since the term test was applied, a row named below stands either in the tables at that sheet or in the retired set at `L8/L6/retired/term-test-2026-12-22/0.md`.
@@ -439,7 +455,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/` and `L7/governance/`. The sheets of `L7/peering/` and `L7/allications/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, and `L7/peering/`. The sheets of `L7/allications/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
