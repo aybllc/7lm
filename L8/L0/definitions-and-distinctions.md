@@ -425,6 +425,23 @@ From the "Does not hold" lists of the fifteen sheets at and beneath `L7/peering/
 | a peer's identity / its represented authority | represented source/owner authority — L7/provenance/authority/ | `L7/peering/public/ingress/peer-1/0.md` |
 | a binding / a substitute | a substitute for the owner's object: "it never becomes a copied substitute or locally authored definition" | `L7/peering/public/ingress/peer-1/object-1/0.md` |
 
+### What the L7 allications sheets do not hold
+
+From the "Does not hold" lists of the seven sheets at and beneath `L7/allications/`, gathered 2026-12-23. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| an outward act / a standing surface | a standing surface rather than an act — a site, an account, an exposed interface, a repository page. These persist, are maintained, and decay; no position in the current topology holds them. | `L7/allications/0.md` |
+| an application / a communication | a correspondence that asks for nothing — `L7/allications/communications/` | `L7/allications/applications/0.md` |
+| an application made / its claim judged sound | the judgement about whether the application's claim is sound — `L8/L5/research/` | `L7/allications/applications/0.md` |
+| a communication / a notification | an issued notice that discharges an obligation — `L7/allications/notifications/` | `L7/allications/communications/0.md` |
+| a notification / the obligation | the obligation or condition itself, which is a governance fact — `L7/governance/` | `L7/allications/notifications/0.md` |
+| a participation / a participant position | participant positions inside the research setting, which are an interior matter — `L8/L5/institution/peers/` | `L7/allications/participations/0.md` |
+| a participation / a peer exchange | a bound peer object exchanged with a body — `L7/peering/` | `L7/allications/participations/0.md` |
+| a participation / what it produced | anything the participation produced that was then released — `L7/allications/publications/` | `L7/allications/participations/0.md` |
+| a publication / what has not left | drafts stamped internal, empty release slots, and material that has not left: none of these is a released publication object | `L7/allications/publications/0.md` |
+| a specification issued / one in development / one consumed | the specification as a written artifact under development — `L8/L4/work/writing/` … an external specification the object consumes, which is bound reference-only — `L7/peering/*/ingress/peer-1/object-1/` (NO EDIT, NO DELETE) | `L7/allications/specifications/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows. Since the term test was applied, a row named below stands either in the tables at that sheet or in the retired set at `L8/L6/retired/term-test-2026-12-22/0.md`.
@@ -455,7 +472,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, and `L7/peering/`. The sheets of `L7/allications/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
@@ -472,4 +489,5 @@ Awaiting the owner's decision.
 - Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
 - The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
 - Definitions owed under the term test: allications and origidity are coined and have none filed. Peer is used in two senses, and no definition separates them.
+- Where a standing surface is held: a site, an account, an exposed interface, a repository page. The sheet `L7/allications/0.md` says no position in the current topology holds them.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
