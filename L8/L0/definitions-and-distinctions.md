@@ -375,6 +375,23 @@ From the "Does not hold" lists of the three sheets beneath `L8/L6/`, gathered 20
 | a superseded specification / the current one | The superseded draft and the retired prior version here do not control anything. | `L8/L6/retired/0.md` |
 | a retained prior sheet / a gate | A `0.md` beneath this directory that is not at the root of a retired set is a retained prior state, not a gate. | `L8/L6/retired/0.md` |
 
+### What the L7 provenance sheets do not hold
+
+From the "Does not hold" lists of the five sheets at and beneath `L7/provenance/`, gathered 2026-12-23. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| provenance / the bound object | the bound peer object itself — `L7/peering/public/ingress/peer-1/object-1/` or the corresponding private position | `L7/provenance/0.md` |
+| provenance / conditions of use | copyright, licensing, patent, permission, access, or restriction conditions — `L7/governance/` | `L7/provenance/0.md` |
+| who owns a source / which source it is | exact source/version identity — `L7/provenance/sources/` | `L7/provenance/authority/0.md` |
+| what an owner represents / what local research concludes | what the local research concludes about the object — `L8/L5/research/` | `L7/provenance/authority/0.md` |
+| authority / permission | legal permission to use or disclose the object — `L7/governance/permissions/` and the other governance positions | `L7/provenance/authority/0.md` |
+| external lineage / internal chronology | the internal chronology of this repository's own work and bindings — `L8/L6/history/` | `L7/provenance/lineage/0.md` |
+| lineage / prior art | prior art as antecedent landscape — `L7/provenance/prior-art/` | `L7/provenance/lineage/0.md` |
+| a derivation recorded / a derivation judged valid | any judgment that a derivation is valid — `L8/L5/research/` | `L7/provenance/lineage/0.md` |
+| an antecedent identified / anticipation judged | the comparison, interpretation, or judgment about whether the antecedent anticipates the local work — `L8/L5/research/` | `L7/provenance/prior-art/0.md` |
+| a source's identity / the source itself | the source text or object itself — when bound, `L7/peering/public/ingress/peer-1/object-1/` or `L7/peering/private/ingress/peer-1/object-1/` (NO EDIT, NO DELETE); otherwise it stays with its owner | `L7/provenance/sources/0.md` |
+
 ### Distinctions carried in the inherited tables
 
 Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows. Since the term test was applied, a row named below stands either in the tables at that sheet or in the retired set at `L8/L6/retired/term-test-2026-12-22/0.md`.
@@ -405,7 +422,7 @@ What this list does not do, cannot establish, or has not reached.
 - The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
-- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/`. The sheets of `L7/` are not yet gathered, and the specification itself is not exhausted.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`. The sheets of `L7/governance/`, `L7/peering/`, and `L7/allications/` are not yet gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
