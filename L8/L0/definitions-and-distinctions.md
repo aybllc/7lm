@@ -1,0 +1,493 @@
+# Definitions and distinctions
+
+**The list, started 2026-12-20.** One place to find every definition this object, the Seven-Layer Model, has authored or carries, and every distinction it draws: what each one is, in the words already written, and where those words stand.
+
+**Standing.** A list, and a start. Apart from the term test, which carries the owner's definition of Term and this list's recommendations under it, it authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here, except the definition of Term, quoted where the term test applies it. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. Where a table names a sheet instead of a section, the words are transcribed exactly from that sheet's "Does not hold" list. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
+
+**Rail.** No row is assigned to a rail. Which of the four rails (Ontological, Semantic, Epistemic, Universality) owns a given distinction is unresolved and is stated here as unresolved, not filled by guess. The list stands at `L8/L0/` because it crosses the rails; a row that is assigned a rail is then filed at that rail's directory and referenced from here.
+
+## Definitions
+
+### Locally authored
+
+| Definition | Where |
+|---|---|
+| First is always 0 | `L8/L0/semantics/definitions/FIRST_IS_ALWAYS_0.md` |
+| Term | `L8/L0/semantics/definitions/TERM.md` |
+
+### Inherited controlled definitions
+
+Thirty-five rows stand at `L8/L0/semantics/definitions/0.md` under "Inherited controlled definitions", thirty-four in the first table and one in the second. They are what remains of seventy-two inherited rows after the term test was applied on 2026-12-22; the rows that stand are unchanged, word for word. The terms, in alphabetical order, with the meanings left where they stand:
+
+adjudication · agnostic · authority artifact · candidate owner · canonical · claim · composition · concept · controlling use · definition · definition status · early merge · epistemic status · equivalence · harmonization · identity · immutable binding · integrity · layer · layer owner · lexical change · live alternative · ontology · owner · pin · provenance · ratification · scientific validity · semantic authority · semantics · source-scoped meaning · supersession · tension · USO · value class
+
+Thirty-seven rows were retired under the term test and stand verbatim, each with its decision and reason, at `L8/L6/retired/term-test-2026-12-22/0.md`.
+
+### Terms the specification states in its own text
+
+The specification says what these terms are in its running text. None is filed as a definition at `L8/L0/semantics/definitions/`; listing one here does not file it.
+
+| Term | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| /0 | In tree notation, /0 denotes that directory's local 0.md without drawing the file as a separate branch. | Self-description and machine-instruction rule |
+| USO | The USO is the compartmentalized scientific interior that allows the components/representations of a bounded thing to occupy their correct layer without forcing the entire repository or corpus to share one maturity status. | Canonical Research Directory Topology |
+| L7, the desk | L7 is the desk: the current external surface where finished work, external bindings, provenance, governance, peering, and allications become addressable without moving their scientific meaning out of the USO. | Forward-face model |
+| L8 | L8 = USO, the bounded scientific object's interior: the research packet on the desk | Canonical Research Directory Topology |
+| allications | allications — the outward acts, of which publication is one | L7, Boundary / traversal rule |
+| Conversion | Any intellectual property to energy, or energy to intellectual property. | L4 conversion rule |
+| the cut | The cut is the realization boundary: L3 and below specify what is admissible, exact, or engineerable; L4 is where resources are committed and an identifiable work product, measurement, execution, or failure is produced. | L4 conversion rule |
+| the catch-all | research/review/ is also where everything awaiting the owner's review lands, however much of it there is. | L5, In the case of |
+| peer-1, object-1 | peer-1 identifies the external peer and object-1 identifies the bounded object exposed by that peer. | L7, Peer-object contract |
+
+### Reserved terms
+
+Preserved by the specification's Harmonization Record with their topology unadjudicated. They are not defined here.
+
+- origidity; certainty; intolerance
+- found; caught; naught
+- regress
+- corpus, as to the broader inherited term
+
+### Terms found in the sheets
+
+Terms met while gathering from the sheets, listed with where their words stand.
+
+| Term | The words, as the sheet has them | Sheet |
+|---|---|---|
+| peer | The specification uses the word peer for both this directory's participant positions and the L7 peering positions; this sheet states the two paths and does not adjudicate their relation. | `L8/L5/institution/peers/0.md` |
+
+## The term test
+
+### Term
+
+A Term is a word or phrase that names a concept. The methodology defines every term it coins. Other words retain their ordinary meanings unless an ambiguity could reasonably change a professional’s conduct or an auditor’s finding and clearer wording or existing definitions cannot resolve it.
+
+The owner's words, given 2026-12-22, and filed at `L8/L0/semantics/definitions/TERM.md`. "The methodology" is read here as the Seven-Layer Model.
+
+### How the test is applied
+
+Every term on this list is put to the definition above and receives one decision, with its reason.
+
+- **Accept.** The methodology coined it, as a new word or as an ordinary word given a sense its ordinary meaning does not supply; or it is an ordinary word whose ambiguity could reasonably change a professional's conduct or an auditor's finding, and neither clearer wording nor an existing definition resolves it. An accepted term must have a definition.
+- **Consolidate.** It names a concept that another term on the list already names. One entry stands.
+- **Reject.** It is an ordinary or borrowed word whose ordinary meaning or existing source definition serves. It is not a Term of this methodology and needs no entry. Where a rejected row carries a rule, the rule stands as a rule where it applies.
+
+Term itself passes: it is an ordinary word, but every decision below turns on it.
+
+The decisions are this list's recommendations under the owner's test. On the owner's instruction of 2026-12-22 the decisions on the inherited rows were applied: the thirty-seven rows rejected or consolidated were retired to `L8/L6/retired/term-test-2026-12-22/0.md`, and the thirty-five accepted rows stand unchanged. The record is `L8/L6/history/term-test-2026-12-22.md`. The decisions on the specification's own terms and on the reserved terms are not applied; they would need the specification's text changed.
+
+### The inherited controlled definitions
+
+Of the seventy-two inherited terms: 35 accepted, 3 consolidated, 34 rejected. Applied 2026-12-22.
+
+| Term | Decision | Reason |
+|---|---|---|
+| adjudication | Accept | The act that fixes which meaning controls. Its ordinary sense omits the written record of the alternatives not selected, and an auditor checks for that record. |
+| agnostic | Accept | The sense here, capability held without endorsement, departs from the ordinary "holding no view". A reader acting on the ordinary sense could treat an empty branch as removable. |
+| artifact | Reject | The ordinary meaning in the field serves. Nothing a professional does turns on the row's added remark. |
+| authority artifact | Accept | Coined compound; its meaning cannot be read from its parts. |
+| broader term | Reject | Standard thesaurus vocabulary; existing definitions resolve it. Not used in the specification. |
+| calibration | Reject | Standard metrology term; the existing source definition resolves it. |
+| candidate owner | Accept | Coined. Whether candidacy counts as ownership changes who may correct an artifact. |
+| canonical | Accept | Ordinary readings include "proven" and "official". Here it means owner-designated only, and an auditor's finding turns on the difference. |
+| claim | Accept | What counts as a claim decides what must carry an epistemic status. The ordinary word does not say. |
+| composition | Accept | An ordinary word given a coined sense, an assembly at L7 whose choices stay local. Not used in the specification; whether it is still current is the owner's call. |
+| concept | Accept | The definition of Term rests on it. Without it that definition is not closed. |
+| consumer | Reject | The ordinary meaning serves. The duty to name and not repair is a rule, and stands as a rule where it applies. |
+| contradiction | Reject | The ordinary logical meaning serves. |
+| controlled vocabulary | Reject | Standard term in information science; existing definitions resolve it. |
+| controlling use | Accept | Coined. It decides which recorded meaning governs a named scope. |
+| definition | Accept | The directory for definitions and the definition of Term both depend on what a definition is. |
+| definition status | Accept | Coined axis. It must be kept apart from epistemic status, and an auditor records each separately. |
+| domain | Reject | The row carries two ordinary senses, and context settles which is meant. |
+| early merge | Accept | Coined name for a prohibited act. A professional must be able to recognize it to avoid it. |
+| epistemic status | Accept | Coined axis. Every claim carries one, so its meaning has to be fixed. |
+| equivalence | Accept | Whether two expressions may be substituted is a finding. The ordinary word is used loosely for identity. |
+| failure | Reject | The ordinary meaning serves; the source definition is there where precision is wanted. |
+| federation | Reject | The row itself marks it a project analogy; clearer wording replaces it. Not used in the specification. |
+| fixed referent | Reject | Borrowed from PROV-DM, where it is defined. Not coined here and not used in the specification. |
+| harmonization | Accept | Names the act that produced the specification and its record. The row records that no source defines it. |
+| identity | Accept | Two senses share the word: a relation between names, and a property of an instance. One row holds both; they should stand as two entries. |
+| immutable binding | Accept | Coined. "Never edited in place" is a duty an auditor tests. |
+| inconsistency | Reject | The ordinary logical meaning serves. |
+| integrity | Accept | The row gives the security sense. The specification's check enforces a different thing under the same word, and the existing definition does not resolve which is meant. |
+| interpretation | Reject | The ordinary meaning serves. The row's second clause is a rule of inference, not a meaning. |
+| label | Reject | The ordinary meaning serves. That a label is not a definition is a rule. |
+| layer | Accept | An ordinary word, but here L0 through L6 only. L7 is numbered and not a layer, and a reader acting on the ordinary sense would miscount. |
+| layer owner | Accept | Coined. It decides where a representation is filed. |
+| lexical change | Accept | Coined. It decides whether a change needs recording. The row refers to "this list" of the prior scaffold, so its scope needs restating. |
+| live alternative | Accept | Coined. It forbids sending a meaning that was not selected to history. |
+| narrower term | Reject | Standard thesaurus vocabulary; existing definitions resolve it. Not used in the specification. |
+| ontology | Accept | The row gives the information-science sense. The Ontological rail may mean something else, and the existing definition does not settle what is filed at that rail. |
+| owner | Accept | Only the owner may correct an artifact. Who that is governs conduct throughout. |
+| pin | Accept | A coined sense of an ordinary word. The specification relies on "pinned" throughout. |
+| pinned authority | Consolidate | Into pin. It is an authority bound by a pin; the phrase adds a rule, not a second concept. |
+| provenance | Accept | The specification separates it from internal memory and from Git history. The ordinary word covers all three. |
+| provisional | Reject | The ordinary meaning serves. It is a value of definition status, not a separate concept. |
+| quasi-synonym | Reject | Standard thesaurus vocabulary; existing definitions resolve it. Not used in the specification. |
+| ratification | Accept | "Ratified" is a disposition in the Harmonization Record. It fixes status and not truth, which the ordinary word does not say. |
+| recall | Reject | The ordinary meaning serves. Not used in the specification. |
+| rejection | Reject | The ordinary meaning serves. Its difference from failure, recall, and supersession is carried by those words' own meanings. |
+| related term | Reject | Standard thesaurus vocabulary; existing definitions resolve it. Not used in the specification. |
+| routing | Reject | The ordinary meaning serves. The row describes a procedure of the prior scaffold. |
+| scale type | Reject | Standard measurement term; existing definitions resolve it. |
+| Scientific Desktop | Consolidate | Into L7, the desk. The Harmonization Record keeps it as a historical mnemonic for the position L7 now names. |
+| scientific validity | Accept | The row says what does not supply it: custody, a hash, authority, consistency, provenance. An auditor's finding turns on exactly that. |
+| scope | Reject | The ordinary meaning serves. |
+| semantic authority | Accept | Coined. It is never acquired by use, mapping, similarity, or custody, and conduct at ingress depends on that. |
+| semantic mapping | Reject | Borrowed, with its own source definition. The scaffold's addition, that it establishes no identity, is a rule. |
+| semantics | Accept | The row gives the language sense. The specification also calls ordinals "semantics" and names a Semantic rail, and the existing definition does not cover those uses. |
+| similarity measure | Reject | The ordinary meaning serves. That it never creates semantic authority is a rule. |
+| source-scoped meaning | Accept | Coined. It forbids merging competing meanings. |
+| successor relation | Reject | Borrowed from PROV-DM, where it is defined. Not used in the specification. |
+| supersession | Accept | "Superseded" is a disposition. A composition's choice is never supersession, which the ordinary word would allow. |
+| synonym | Reject | The ordinary meaning serves. |
+| syntax | Reject | The ordinary meaning serves. Not used in the specification. |
+| taxonomy | Reject | Standard term; existing definitions resolve it. Not used in the specification. |
+| tension | Accept | The ordinary sense is vague. Here it is a recorded finding distinct from contradiction, and an auditor chooses between the two. |
+| term | Consolidate | Into Term, as defined above. One concept; the row's point, that a term is the sign and not the meaning, is kept as a note. |
+| terminology | Reject | The ordinary meaning serves; the row itself records that no source definition was found. |
+| thesaurus | Reject | Standard term; existing definitions resolve it. Not used in the specification. |
+| thesaurus union | Reject | Describes an act in ordinary words. Not used in the specification. |
+| type | Reject | The ordinary meaning serves. The row's second clause is a rule. |
+| USO | Accept | Coined. Its two statements are to be consolidated into one; which stands is the owner's decision. |
+| validation | Reject | The existing ISO definition resolves it, including its difference from verification. |
+| value class | Accept | Coined, and the methodology defines what it coins. Not used in the specification. |
+| vocabulary | Reject | Standard term; existing definitions resolve it. |
+
+### The terms the specification states in its own text
+
+Of the nine: 8 accepted, 1 rejected. Not applied.
+
+| Term | Decision | Reason |
+|---|---|---|
+| /0 | Accept | Coined notation; no ordinary reading supplies it. |
+| USO | Accept | Coined; see the inherited row above. |
+| L7, the desk | Accept | Coined names for one position. Surface, Forward Face, Desktop, and desk are consolidated under it. |
+| L8 | Accept | Coined. It is a count and not a position, which no ordinary reading supplies. USO names the interior and L8 the directory; the Harmonization Record keeps both. |
+| allications | Accept | A coined word. No definition is filed for it, so under the rule one is owed. |
+| Conversion | Accept | An ordinary word given a coined sense: intellectual property to energy, or energy to intellectual property. |
+| the cut | Accept | Coined name for the realization boundary. |
+| the catch-all | Reject | An ordinary phrase. The path `L8/L5/research/review/` is the clearer wording. |
+| peer-1, object-1 | Accept | Coined notation. It names two concepts, peer and object, and each needs its own entry. |
+
+### The reserved terms
+
+Two entries are accepted, one is rejected in part, and two cannot be decided because no sense is stated for them.
+
+| Term | Decision | Reason |
+|---|---|---|
+| origidity | Accept | A coined word, so the methodology must define it. It is reserved with no stated meaning; the definition is owed. |
+| found; caught; naught | Accept | Ordinary words given stated roles: the observer role, the zero state, the empty or settled state. The ordinary meanings would mislead. |
+| certainty; intolerance | No decision | Ordinary words reserved as candidate L1 semantics. No special sense is stated, so the test cannot be applied. |
+| regress | No decision | Reserved as a holding concept. No sense is stated, so the test cannot be applied. |
+| corpus | Reject | For the released sense, the path `L7/allications/publications/` is the clearer wording. The broader inherited term has no stated sense and is not decided. |
+
+### The terms found in the sheets
+
+One term so far, accepted. Not applied.
+
+| Term | Decision | Reason |
+|---|---|---|
+| peer | Accept | One word names two things: a participant position at L5 and a bound external party at L7. Which is meant decides where a thing is filed, and the sheet says the relation is not adjudicated. |
+
+## Distinctions
+
+### The count and the names
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| ordinal / number | Ordinals are semantics; numbers are magnitudes; the relation between them is "is". | Seven-layer count and harmonization rule |
+| layer / numbered position | L7 is a magnitude, the position numbered 7, the eighth reached in traversal: numbered, not a layer. | Seven-layer count and harmonization rule |
+| count / position | L8 is a count, not a position: the interior's own zero over the seven layer zeros. | Seven-layer count and harmonization rule |
+| counted from 0 / counted from 1 | Peers are physical and are counted from 1 at L7/peering/: peer-1, object-1. The layers are counted from 0 … The two counts do not conflict. | Seven-layer count and harmonization rule |
+| a reading / a change | The envelope is a reading of that layout, not a change to it. | Seven-layer count and harmonization rule |
+| the term USO / the directory L8 | The term USO remains the name of the bounded scientific object's interior; the directory is L8, the research packet on the desk, a count and not a rank. | Harmonization Record |
+
+### Meaning, description, and the machine
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| human meaning / machine instruction | /0 carries human-readable meaning; metadata carries machine-actionable instruction. Neither replaces the other. | Self-description and machine-instruction rule |
+| description / prescription | Description does not become prescription merely because the structure can be traversed. | Direction rule |
+| architecture / implementation status | Architecture and implementation status are separate claims. | Originating architectural constraint |
+| capability / population | Presence in the agnostic topology establishes admissible capability, not mandatory population. | Architecture-wide dependency rules |
+| positions / what may be touched | The tree states positions; what any intelligence may write is not stated by the tree. | L7, Many intelligences at one face |
+
+### Whose definition it is
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| locally authored / externally owned | An externally owned definition is not copied into L0 merely to populate the directory. | L0, Boundary / traversal rule |
+| deference / truth, endorsement, authorship | This declared trust is not a claim that the definition is objectively true, not an endorsement of downstream claims, and not a transfer of authorship. | Contextual semantic route |
+| baseline / delta | The baseline and delta remain separately owned and overlaid rather than blended into a dual-owned definition. | Contextual semantic route |
+| one object's argument / another's | An argument about Autonomous cannot silently stand in for an argument about Auditonomous. | Contextual semantic route |
+| interpretation / ownership | L5 may interpret externally owned definitions, but interpretation does not transfer ownership of the peer definition into L0. | L5, Boundary / traversal rule |
+| a second work / the object | A second work inside a repository is not the object. | Exemplars as instantiated |
+
+### Topology and containment
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| physical siblinghood / semantic sequence | Physical siblinghood and semantic sequence are different relations: crossing L7 <-> L6 is a boundary/peering event, not filesystem nesting. | 2. Topology and traversal |
+| analytic view / filesystem nesting | These bundles are semantic and dependency views, not filesystem nesting and not mandatory traversal paths. | 2. Topology and traversal |
+| operational containment / analytic expansion | Operational containment and analytic expansion are different relations. | Architecture-wide dependency rules |
+| OSI L7 / 7LM L7 | OSI L7 is not 7LM L7, and the OSI layer numbers do not map onto the 7LM layer numbers. | 3.1 OSI as an operating architecture |
+| one subject / its several representations | Role remains decisive: an exact model may be L2, its engineering realization may be L3, the model as made or operated is L4, and its research meaning is L5. … Overlay does not collapse ownership or duplicate the whole book at every layer. | L4 conversion rule; Auditonomous academic-book traversal |
+
+### Between the layers
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| contract (L0) / admissible states (L1) | L0 establishes the local semantic/foundational contract; L1 establishes admissible states under that contract. | 2. Topology and traversal |
+| pedagogy / rail | System-level traversal/attachment pedagogy as a directory/function, without making Pedagogy a fifth rail. | L0, Owns / represents |
+| static possibility (L1) / operation (L2) | L1 establishes the admissible state space. Formal operation begins at L2. | L1, Boundary / traversal rule |
+| mathematical permission / engineering or empirical permission | Mathematical permission is not automatic engineering or empirical permission. | L1, State-space and claim boundaries |
+| stopping / rejection | The construction stops at the first unresolved required bridge. … That is not rejection. It is honest placement. | L1, Mathematical permission is not automatic scientific or engineering permission |
+| exact (L2) / tolerant (L3) | Engineering tolerance, numerical approximation, and numerical uncertainty belong to L3, not to L2 exact formal ownership. | L2, Boundary / traversal rule |
+| specified (L3) / realized (L4) | L3 owns engineering approximation and feasibility; it does not own the realized L4 output. | L3, Boundary / traversal rule |
+| writing / its meaning / its release | Writing belongs to L4 as performed work. Its research meaning belongs to L5; a released publication belongs to L7. | L4, Boundary / traversal rule |
+| result (L4) / conclusion (L5) | L4 does not authorize its own L5 interpretation and cannot flatten lower contracts into a convenience summary. | L4, Hard boundary |
+| consensus, authority / proof, measurement | Consensus, prose, authority, or usefulness cannot substitute for proof, measurement, or a lower-layer fact. | L5, Hard boundary |
+| scale or ladder / state space | A scale, a ladder, or a vocabulary of levels or statuses is semantics of layer 4 and up: as written it is an L4 object, and what it means is L5 discourse. It is not an L1 state space and not L2 mathematics. | L5, In the case of |
+| the record (L6) / the judgment (L5) | L6 records, preserves, and orients; it does not make the L5 research judgment or establish truth. | L6, Hard boundary |
+| Git history / scientific memory | Git history can support L6 reconstruction, but Git history and scientific memory/provenance are not the same object. | Git and scientific memory |
+| internal memory (L6) / external provenance (L7) | Internal reconstructable memory remains L6; external source, authority, prior art, and public provenance belong at L7/provenance/. | Harmonization Record |
+| integrity / no deletion | Integrity is enforced; no deletion is implied. | Git and scientific memory |
+| retirement / erasure | Retirement preserves the record rather than erasing it. | L6, Acceptance / boundary check |
+
+### At the face
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| exposure / direction | Public/private exposure and ingress/egress direction remain independent peering distinctions. | L7, Boundary / traversal rule |
+| peer / object | peer-1 identifies the external peer and object-1 identifies the bounded object exposed by that peer. | L7, Peer-object contract |
+| presence / validity | Presence, publication, copyright, patent status, custody, or provenance at L7 does not make an object valid, complete, true, or internally authored. … Presence on the desk establishes nothing by itself. | L7, Hard boundary; Forward-face model |
+| exposure / maturity | Material crossing outward may lose fidelity and may never gain scientific maturity merely by being exposed. | Forward-face model, Standing rules |
+| the six outward acts | One family, one place, the six senses kept distinct within it. … Saying something outward is neither releasing nor asking nor discharging a duty to notify. | L7, Directory prose and rationale |
+
+### The repository
+
+| Kept apart | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| README / documentation | README.md is where a reader starts; it is not the documentation. | Canonical Research Directory Topology |
+| repository infrastructure / layer | General repository infrastructure is not automatically a layer. | Canonical Research Directory Topology |
+
+### What the Layer 0 sheets do not hold
+
+From the "Does not hold" lists of the six sheets beneath `L8/L0/`, gathered 2026-12-22. Each line names a thing that looks as if it belongs at the sheet's directory and the path where it belongs. All six sheets also exclude externally owned definitions copied inward; that distinction is the row "locally authored / externally owned" above and is not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| a universality distinction / a proof of generality | Proofs or exact relations that would establish generality — `L8/L2/formal-mathematics/`. | `L8/L0/universality/0.md` |
+| a universality distinction / a conclusion about generality | Research conclusions about the object's generality — `L8/L5/research/`. | `L8/L0/universality/0.md` |
+| one object's pedagogy / a guide to the model | This directory explains how this one object is traversed and attached; a guide to the model as a whole is not any one object's L0 pedagogy. | `L8/L0/pedagogy/0.md` |
+| traversal pedagogy (L0) / the framing of an inquiry (L5) | Research interpretation, institutional debate, or pedagogical framing of an inquiry — `L8/L5/research/` | `L8/L0/pedagogy/0.md` |
+| an epistemic distinction / a research judgment | Research judgment, review, or findings about what is known — `L8/L5/research/`. | `L8/L0/epistemic/0.md` |
+| a versioned distinction / its history | Reconstructable development history and corrections beyond the versioned distinction itself — `L8/L6/history/`; superseded distinctions no longer current — `L8/L6/retired/`. | `L8/L0/epistemic/0.md` |
+| an ontological distinction / an admissible state | Admissible states, possibilities, or exclusions — `L8/L1/state-space/`. | `L8/L0/ontology/0.md` |
+| an ontological distinction / realized work | Realized work of any kind — `L8/L4/work/`. | `L8/L0/ontology/0.md` |
+| one rail / its neighbours | Ontological, epistemic, or universality distinctions — `L8/L0/ontology/`, `L8/L0/epistemic/`, `L8/L0/universality/`. | `L8/L0/semantics/0.md` |
+| local meaning / prior art | Prior art — `L7/provenance/prior-art/`. | `L8/L0/semantics/0.md` |
+| semantic reading / exact formula / applied formula | Exact formulas, relations, operators, or proofs — `L8/L2/formal-mathematics/`. … Applied, tolerant, adaptive, or engineering formulas — `L8/L3/engineering-mathematics/`. | `L8/L0/semantics/0.md` |
+| a definition / other semantic representation | Semantic representation that is not a definition — `L8/L0/semantics/`. | `L8/L0/semantics/definitions/0.md` |
+| a definition / a research claim | Research claims and thesis statements — `L8/L5/research/lanes/`. | `L8/L0/semantics/definitions/0.md` |
+
+### What the Layer 1 and Layer 2 sheets do not hold
+
+From the "Does not hold" lists of `L8/L1/state-space/0.md` and the four sheets at and beneath `L8/L2/formal-mathematics/`, gathered 2026-12-22. The layers' own sheets, `L8/L1/0.md` and `L8/L2/0.md`, carry no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| an admitted state / whether it is warranted | research judgment about whether an admitted state is scientifically warranted — `L8/L5/research/` | `L8/L1/state-space/0.md` |
+| the current state space / a superseded version | superseded state-space versions kept as internal history — `L8/L6/` | `L8/L1/state-space/0.md` |
+| a local state space / an externally owned one | externally owned state-space definitions; these remain owned by their source and are bound through the L7 boundary (`L7/peering/`) rather than copied here | `L8/L1/state-space/0.md` |
+| reserved / placed | the reserved terms "origidity; certainty; intolerance" — reserved as candidate L1 semantics with topology unadjudicated; this directory is not their home | `L8/L1/state-space/0.md` |
+| a symbol / its meaning | semantic and foundational meaning of the symbols — `L8/L0/semantics/` and `L8/L0/semantics/definitions/` | `L8/L2/formal-mathematics/0.md` |
+| a formal result / what it means | research interpretation of what a formal result means — `L8/L5/research/` | `L8/L2/formal-mathematics/0.md` |
+| operator / relation / proof | the exact relations the operators preserve or induce — `L8/L2/formal-mathematics/relations/` … proofs that an operator has its stated properties, and the obligations left open — `L8/L2/formal-mathematics/proofs/` | `L8/L2/formal-mathematics/operators/0.md` |
+| an operator defined / an operator run | an operator as executed, deployed, or run — `L8/L4/work/computation/` | `L8/L2/formal-mathematics/operators/0.md` |
+| a proof / a numerical check | a numerical check, simulation, or error bound offered in place of a proof — `L8/L3/engineering-mathematics/` | `L8/L2/formal-mathematics/proofs/0.md` |
+| a proof / a proof run | a proof-checking or test run as executed and its recorded outputs or failures — `L8/L4/work/computation/` | `L8/L2/formal-mathematics/proofs/0.md` |
+| a relation stated / a relation computed or measured | a relation as computed or measured — `L8/L4/work/` | `L8/L2/formal-mathematics/relations/0.md` |
+
+### What the Layer 3 sheets do not hold
+
+From the "Does not hold" lists of the four sheets at and beneath `L8/L3/engineering-mathematics/`, gathered 2026-12-22. The layer's own sheet, `L8/L3/0.md`, carries no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| a formula applied / its semantic reading | the semantic reading of a formula — `L8/L0/` ("Semantic reading remains L0") | `L8/L3/engineering-mathematics/0.md` |
+| a method / the standard it relies on | externally owned standards or source texts relied on by a method — bound through `L7/`, not copied here | `L8/L3/engineering-mathematics/0.md` |
+| an approximation / what it approximates | the exact relation itself — `L8/L2/formal-mathematics/relations/` … the exact operator or constructor being approximated — `L8/L2/formal-mathematics/operators/` | `L8/L3/engineering-mathematics/approximation/0.md` |
+| an approximation / its uncertainty / its tolerance | the uncertainty or error characterization of the approximation — `../uncertainty/` … the declared tolerance the approximation must meet — `../tolerances/` | `L8/L3/engineering-mathematics/approximation/0.md` |
+| an approximation / its realization | the computation, experiment, or writing that realizes the approximation — `L8/L4/work/` | `L8/L3/engineering-mathematics/approximation/0.md` |
+| a bound declared / a bound met | the test, run, or measurement showing whether a bound was met — `L8/L4/work/` | `L8/L3/engineering-mathematics/tolerances/0.md` |
+| exactness / uncertainty | the exact relation, whose exactness carries no engineering uncertainty — `L8/L2/formal-mathematics/relations/` | `L8/L3/engineering-mathematics/uncertainty/0.md` |
+| uncertainty characterized / an empirical figure | the measurement, run, or observation that produced an empirical figure — `L8/L4/work/` | `L8/L3/engineering-mathematics/uncertainty/0.md` |
+
+### What the Layer 4 sheets do not hold
+
+From the "Does not hold" lists of the four sheets at and beneath `L8/L4/work/`, gathered 2026-12-22. The layer's own sheet, `L8/L4/0.md`, carries no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| the work / its history | Internal version, correction, failure, and supersession history — `L8/L6/history/`; retired states — `L8/L6/retired/`. | `L8/L4/work/0.md` |
+| the work / what specifies it | Engineering method, tolerance, uncertainty, and approximation that specify the work — `L8/L3/engineering-mathematics/`. | `L8/L4/work/0.md` |
+| the bounded work / repository support | Generic repository support: "Infrastructure belongs at L4 only when it is the bounded work or conversion being made; generic repository support is not automatically a layer." | `L8/L4/work/0.md` |
+| computation as run / machine instructions | Machine instructions for this repository. Machine-readable metadata for realized work is described at `L8/L4/` and is not instantiated; this directory holds computation as run when there is any, not automation of the scaffold. | `L8/L4/work/computation/0.md` |
+| computation / writing / experiment | Writing and experiments as run — `L8/L4/work/writing/` and `L8/L4/work/experiments/`. | `L8/L4/work/computation/0.md` |
+| an experiment performed / its measurement design | Measurement design, engineering method, tolerance, uncertainty, and approximation — `L8/L3/engineering-mathematics/`. | `L8/L4/work/experiments/0.md` |
+| data collected / its source / its history | External source or lineage of collected data — `L7/provenance/`; internal development history — `L8/L6/history/`. | `L8/L4/work/experiments/0.md` |
+| a document / a definition quoted in it | External definitions quoted in a document: "Owner remains external at L7 peering; source/version/authority/prior-art relation is L7 provenance; applicable legal/access conditions are L7 governance." | `L8/L4/work/writing/0.md` |
+
+### What the Layer 5 sheets do not hold
+
+From the "Does not hold" lists of the seven sheets beneath `L8/L5/`, gathered 2026-12-22. The layer's own sheet, `L8/L5/0.md`, carries no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| the research record / the participants | institutional participant positions — `L8/L5/institution/` | `L8/L5/research/0.md` |
+| a finding / what it rests on | the work and evidence a finding rests on — `L8/L4/work/` | `L8/L5/research/findings/0.md` |
+| a finding / its lane / its review | the line of inquiry that produced it — `L8/L5/research/lanes/` … the review, criticism, or audit of it — `L8/L5/research/review/` | `L8/L5/research/findings/0.md` |
+| a finding / a definition | a definition; a finding may fix what a definition's consequences are, but the definition stays at `L8/L0/semantics/definitions/` or, for a peer definition, at its `L7/peering/` binding | `L8/L5/research/findings/0.md` |
+| a current finding / a refuted one | refuted or superseded findings as retained history — `L8/L6/` | `L8/L5/research/findings/0.md` |
+| a finding / its released form | the released form of a finding — `L7/allications/publications/` | `L8/L5/research/findings/0.md` |
+| review / proof or measurement | proof or measurement; review cannot supply either — `L8/L2/formal-mathematics/`, `L8/L4/work/` | `L8/L5/research/review/0.md` |
+| a review / the reviewer's position | peer participant positions, including a reviewer's institutional position — `L8/L5/institution/peers/` | `L8/L5/research/review/0.md` |
+| participant positions / teaching | teaching as research meaning — owned at `L8/L5/` (layer sheet, Owns / represents); this directory holds only the participant positions | `L8/L5/institution/0.md` |
+| a forum realized / a forum exposed | a forum or chat interface as realized and operated — `L8/L4/work/`; as exposed — `L7/` | `L8/L5/institution/0.md` |
+| a participant peer / a bound peer | The specification uses the word peer for both this directory's participant positions and the L7 peering positions; this sheet states the two paths and does not adjudicate their relation. | `L8/L5/institution/peers/0.md` |
+
+### What the Layer 6 sheets do not hold
+
+From the "Does not hold" lists of the three sheets beneath `L8/L6/`, gathered 2026-12-23. The layer's own sheet, `L8/L6/0.md`, carries no such list. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| history / a retired state | Retired or superseded internal states and bindings that are no longer current — `L8/L6/retired/` | `L8/L6/history/0.md` |
+| referencing a source / owning it | A history record may reference a source; the reference resolves to `L7/` and is not re-owned here. | `L8/L6/history/0.md` |
+| a commit identifier / the memory | Git records repository change events; a commit identifier in a record here is an orientation pointer, not the scientific memory. The memory is the record. | `L8/L6/history/0.md` |
+| material from outside / material already inside | material arriving from outside the object, a memo from the public included — `L7/peering/public/ingress/` or `L7/peering/private/ingress/` | `L8/L6/in/0.md` |
+| incoming memory / work awaiting review | work awaiting the owner's review — `L8/L5/research/review/` | `L8/L6/in/0.md` |
+| a record to be written / a record once written | records of prior states, corrections, and failures once written — `L8/L6/history/` | `L8/L6/in/0.md` |
+| a retired binding / an active one | Active peer bindings — `L7/peering/`. | `L8/L6/retired/0.md` |
+| a superseded specification / the current one | The superseded draft and the retired prior version here do not control anything. | `L8/L6/retired/0.md` |
+| a retained prior sheet / a gate | A `0.md` beneath this directory that is not at the root of a retired set is a retained prior state, not a gate. | `L8/L6/retired/0.md` |
+
+### What the L7 provenance sheets do not hold
+
+From the "Does not hold" lists of the five sheets at and beneath `L7/provenance/`, gathered 2026-12-23. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| provenance / the bound object | the bound peer object itself — `L7/peering/public/ingress/peer-1/object-1/` or the corresponding private position | `L7/provenance/0.md` |
+| provenance / conditions of use | copyright, licensing, patent, permission, access, or restriction conditions — `L7/governance/` | `L7/provenance/0.md` |
+| who owns a source / which source it is | exact source/version identity — `L7/provenance/sources/` | `L7/provenance/authority/0.md` |
+| what an owner represents / what local research concludes | what the local research concludes about the object — `L8/L5/research/` | `L7/provenance/authority/0.md` |
+| authority / permission | legal permission to use or disclose the object — `L7/governance/permissions/` and the other governance positions | `L7/provenance/authority/0.md` |
+| external lineage / internal chronology | the internal chronology of this repository's own work and bindings — `L8/L6/history/` | `L7/provenance/lineage/0.md` |
+| lineage / prior art | prior art as antecedent landscape — `L7/provenance/prior-art/` | `L7/provenance/lineage/0.md` |
+| a derivation recorded / a derivation judged valid | any judgment that a derivation is valid — `L8/L5/research/` | `L7/provenance/lineage/0.md` |
+| an antecedent identified / anticipation judged | the comparison, interpretation, or judgment about whether the antecedent anticipates the local work — `L8/L5/research/` | `L7/provenance/prior-art/0.md` |
+| a source's identity / the source itself | the source text or object itself — when bound, `L7/peering/public/ingress/peer-1/object-1/` or `L7/peering/private/ingress/peer-1/object-1/` (NO EDIT, NO DELETE); otherwise it stays with its owner | `L7/provenance/sources/0.md` |
+
+### What the L7 governance sheets do not hold
+
+From the "Does not hold" lists of the seven sheets at and beneath `L7/governance/`, gathered 2026-12-23. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| a condition / when it was applied | the internal history of when a condition was applied or changed — `L8/L6/history/` | `L7/governance/0.md` |
+| a condition / a scientific judgment | any scientific judgment about the object — `L8/L5/research/` | `L7/governance/0.md` |
+| access / exposure | whether the object is publicly or privately held — `L7/peering/public/` and `L7/peering/private/` | `L7/governance/access/0.md` |
+| access / licence | licence terms that follow from the access route — `L7/governance/licensing/` | `L7/governance/access/0.md` |
+| what is barred / who may access / what is permitted | who may access the object — `L7/governance/access/` … what is affirmatively permitted — `L7/governance/permissions/` | `L7/governance/controlled/0.md` |
+| a restriction / the condition it derives from | the copyright, licence, or patent condition from which the restriction derives — `L7/governance/copyright/`, `L7/governance/licensing/`, `L7/governance/patents/` | `L7/governance/controlled/0.md` |
+| a licence instrument / the condition it imposes | a licence instrument itself, when one is held — `L7/governance/licensing/`; the condition it imposes is stated here | `L7/governance/copyright/0.md` |
+| copyright / represented authority | who owns or speaks for the object as a matter of authority — `L7/provenance/authority/` | `L7/governance/copyright/0.md` |
+| a licence / copyright ownership | copyright ownership as such — `L7/governance/copyright/` | `L7/governance/licensing/0.md` |
+| a licence / a permission for one use | explicit permissions granted for a particular use, disclosure, or exchange — `L7/governance/permissions/` | `L7/governance/licensing/0.md` |
+
+### What the L7 peering sheets do not hold
+
+From the "Does not hold" lists of the fifteen sheets at and beneath `L7/peering/`, gathered 2026-12-23. The private and public sheets repeat many of each other's lines; a line that stands on several sheets is listed once, from one of them. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| an exchange with a peer / a release | the released publication object — L7/allications/publications/ | `L7/peering/0.md` |
+| the external relation / the scientific meaning | L7 owns the external relation, not the lower-layer scientific meaning. | `L7/peering/0.md` |
+| public / private | non-public exposure or custody — L7/peering/private/ | `L7/peering/public/0.md` |
+| a private exchange / what keeps it private | restrictions, permissions, and access conditions that keep the exchange non-public — L7/governance/controlled/, L7/governance/permissions/, L7/governance/access/ | `L7/peering/private/egress/0.md` |
+| an outgoing package / its internal memory | the package's internal memory — L8/L6/ | `L7/peering/private/egress/0.md` |
+| outbound / inbound | inbound material — L7/peering/public/ingress/ | `L7/peering/public/egress/0.md` |
+| a definition exposed / the definition owned | the definition being exposed, which lives once at its owner — L8/L0/semantics/definitions/ when this repository is the author | `L7/peering/public/egress/0.md` |
+| a peer's identity / its represented authority | represented source/owner authority — L7/provenance/authority/ | `L7/peering/public/ingress/peer-1/0.md` |
+| a binding / a substitute | a substitute for the owner's object: "it never becomes a copied substitute or locally authored definition" | `L7/peering/public/ingress/peer-1/object-1/0.md` |
+
+### What the L7 allications sheets do not hold
+
+From the "Does not hold" lists of the seven sheets at and beneath `L7/allications/`, gathered 2026-12-23. Lines that repeat a distinction already listed above are not repeated.
+
+| Kept apart | The words, as the sheet has them | Sheet |
+|---|---|---|
+| an outward act / a standing surface | a standing surface rather than an act — a site, an account, an exposed interface, a repository page. These persist, are maintained, and decay; no position in the current topology holds them. | `L7/allications/0.md` |
+| an application / a communication | a correspondence that asks for nothing — `L7/allications/communications/` | `L7/allications/applications/0.md` |
+| an application made / its claim judged sound | the judgement about whether the application's claim is sound — `L8/L5/research/` | `L7/allications/applications/0.md` |
+| a communication / a notification | an issued notice that discharges an obligation — `L7/allications/notifications/` | `L7/allications/communications/0.md` |
+| a notification / the obligation | the obligation or condition itself, which is a governance fact — `L7/governance/` | `L7/allications/notifications/0.md` |
+| a participation / a participant position | participant positions inside the research setting, which are an interior matter — `L8/L5/institution/peers/` | `L7/allications/participations/0.md` |
+| a participation / a peer exchange | a bound peer object exchanged with a body — `L7/peering/` | `L7/allications/participations/0.md` |
+| a participation / what it produced | anything the participation produced that was then released — `L7/allications/publications/` | `L7/allications/participations/0.md` |
+| a publication / what has not left | drafts stamped internal, empty release slots, and material that has not left: none of these is a released publication object | `L7/allications/publications/0.md` |
+| a specification issued / one in development / one consumed | the specification as a written artifact under development — `L8/L4/work/writing/` … an external specification the object consumes, which is bound reference-only — `L7/peering/*/ingress/peer-1/object-1/` (NO EDIT, NO DELETE) | `L7/allications/specifications/0.md` |
+
+### Distinctions carried in the inherited tables
+
+Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by what it is kept apart from. The groups are named here; the words stay in the rows. Since the term test was applied, a row named below stands either in the tables at that sheet or in the retired set at `L8/L6/retired/term-test-2026-12-22/0.md`.
+
+- term / concept / definition / label
+- definition status / epistemic status
+- canonical / proven, validated, or universally true
+- integrity / truth
+- scientific validity / custody, hash, authority, internal consistency, provenance
+- validation / verification
+- identity / equivalence / semantic mapping
+- synonym / quasi-synonym / related term
+- contradiction / tension / inconsistency
+- adjudication / ratification
+- candidate owner / owner
+- rejection / failure / recall / supersession
+- supersession / a composition's choice
+- federation / thesaurus union
+- similarity measure / semantic authority
+
+## Limitations
+
+What this list does not do, cannot establish, or has not reached.
+
+- It settles no meaning. The cited text controls, and a row here that differs from it is wrong.
+- It says nothing about whether any definition or distinction is true, valid, or complete. It records where words stand.
+- Which statements count as distinctions is a selection made in compiling the list. The owner has not adjudicated the selection.
+- The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
+- No distinction is assigned to a rail.
+- The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
+- Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
+- The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
+- The term test is applied only to terms already on this list. Terms the specification coins that are not yet listed, among them rail, sheet, bounded object, and packet, are not yet tested.
+- A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
+- Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
+- The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
+
+## Open
+
+Awaiting the owner's decision.
+
+- Rail assignment of every distinction above.
+- Whether any term the specification states in its own text is to be filed as a locally authored definition at `L8/L0/semantics/definitions/`.
+- Whether "the methodology" in the definition of Term means the Seven-Layer Model.
+- Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
+- The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
+- Definitions owed under the term test: allications and origidity are coined and have none filed. Peer is used in two senses, and no definition separates them.
+- Where a standing surface is held: a site, an account, an exposed interface, a repository page. The sheet `L7/allications/0.md` says no position in the current topology holds them.
+- USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
