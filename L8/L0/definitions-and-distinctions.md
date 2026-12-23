@@ -99,6 +99,10 @@ Terms the specification uses that are not in the table above, listed with where 
 | intellectual property, what it takes in | an energetic event, operation, measurement, observation, success, or failure is captured as an identifiable intellectual object | L4 conversion rule |
 | semantic drift | semantic drift is expected to originate when the local L0 meaning contract changes or is misapplied | L0, Research Note |
 | the board | Freeze the board: dimensions, admissible states, invariants, exclusions, equivalence/identity conditions, and static compatibility. | L1, Function |
+| object of inquiry | When the question changes to the origins, development, justification, standardization, institutional history, or design constraints of OSI, the inquiry may rail the OSI object across the 7LM architecture. | 3.2 OSI as an object of inquiry |
+| analytic view | The arrows, groupings, and visual bands in this outline indicate traversal, dependency, or analytic view; they do not create child-directory containment. | 2. Topology and traversal |
+| analytic expansion | analytic expansion answers which 7LM owner is needed to state the particular question or representation correctly | 3. Contained architectures and analytic expansion |
+| interior | L6 through L0 are the scientific interior. | 2. Topology and traversal |
 
 ### Terms found in the sheets
 
@@ -237,7 +241,7 @@ Two entries are accepted, one is rejected in part, and two cannot be decided bec
 
 ### The further terms the specification uses
 
-Of the thirty-three: 13 accepted, 5 consolidated, 15 rejected. Not applied.
+Of the thirty-seven: 13 accepted, 8 consolidated, 16 rejected. Not applied.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -274,6 +278,10 @@ Of the thirty-three: 13 accepted, 5 consolidated, 15 rejected. Not applied.
 | energy | Accept | Conversion rests on it, and it takes in writing, teaching, and operation, which is wider than the physical quantity. Without a stated sense, whether a conversion was made cannot be tested. No definition is filed, so one is owed. |
 | semantic drift | Accept | Preventing it is a stated purpose, and where it originates is a stated hypothesis, but what counts as drift is not said. Whether a deliberate, versioned change of meaning is drift is the case an auditor would meet. No definition is filed, so one is owed. |
 | the board | Reject | A figure of speech for the state space, which is the clearer wording. |
+| object of inquiry | Reject | An ordinary phrase for what is being asked about. |
+| analytic view | Consolidate | Into rail, in its sense of a route across layers. Section 3.3 is headed "Nested analytic views" and calls them "selectable analytic rails". |
+| analytic expansion | Consolidate | Into rail, in its sense of the act. The specification uses it for questions "railed through other 7LM layers". Its contrast with operational containment is kept as a distinction. |
+| interior | Consolidate | Into USO, which the specification states as the scientific interior. Both name L0 through L6. |
 
 ### The terms found in the sheets
 
@@ -566,7 +574,7 @@ What this list does not do, cannot establish, or has not reached.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered, and the specification itself is not exhausted.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
-- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them object of inquiry, analytic view, and interior, are not yet tested.
+- The term test is applied only to terms already on this list. Terms the specification coins or uses in its own way that are not yet listed, among them machine metadata, orchestrator, and claim space, are not yet tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
 - Applying the test retired rows; it rewrote none. The notes on the standing rows identity, ontology, semantics, lexical change, and USO are not acted on.
 - The words were checked against the repository as it stood on 2026-12-23. A later change to the specification or a sheet is not reflected until the list is next refined.
@@ -580,6 +588,7 @@ Awaiting the owner's decision.
 - Whether "the methodology" in the definition of Term means the Seven-Layer Model.
 - Whether the specification is to be changed where the term test rejected one of its terms: "the catch-all", and the released sense of "corpus".
 - The standing rows that need the owner's attention under the test: identity (two senses in one row), ontology and semantics (the row's sense may not be the rail's), lexical change (refers to the prior scaffold's list).
+- Whether the standing row pin is wide enough. It names a binding in L7 to an external authority artifact, while the specification also has the object "pin lower-layer contracts" of its own.
 - Definitions owed under the term test: allications, origidity, rail, bounded object, gate, peering, handoff, maturity, contract, intellectual property, energy, and semantic drift have none filed. Peer is used in two senses, and no definition separates them.
 - Whether "bounded thing" and "bounded scientific object" name the same concept as "bounded object". The specification uses all three and does not say.
 - Whether "intellectual property" and "intellectual object", both used of Conversion at L4, name the same concept.
