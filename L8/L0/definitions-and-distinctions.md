@@ -1,8 +1,8 @@
 # Definitions and distinctions
 
-**The list, started 2026-12-20.** One place to find every definition this object, the Seven-Layer Model, has authored or carries, and every distinction it draws: what each one is, in the words already written, and where those words stand.
+**The list, started 2026-12-20.** One place to find every definition this object, the Seven-Layer Model, has authored or carries, and every distinction it draws: what each one is, in the words already written, and where those words stand. It also gathers the limitations the specification states for the model.
 
-**Standing.** A list, and a start. Apart from the term test, which carries the owner's definition of Term and this list's recommendations under it, it authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here, except the definition of Term, quoted where the term test applies it. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. Where a table names a sheet instead of a section, the words are transcribed exactly from that sheet's "Does not hold" list. The left-hand column, which names what is kept apart, is this list's own label and carries no authority.
+**Standing.** A list, and a start. Apart from the term test, which carries the owner's definition of Term and this list's recommendations under it, it authors nothing and adjudicates nothing. Each row points to the text that controls; where a row here and that text differ, that text controls. A definition lives once, at its owner: the definitions are listed by reference and are not restated here, except the definition of Term, quoted where the term test applies it. The words in the distinctions tables are transcribed exactly from the specification, `L8/L4/work/writing/7lm-harmonized-architecture-specification.md`, version of 28 November 2026; a mark of omission ( … ) joins words taken from separate sentences of the same passage. Where a table names a sheet instead of a section, the words are transcribed exactly from that sheet's "Does not hold" list. The left-hand column, which names what is kept apart, is this list's own label and carries no authority. The tables of the model's limitations are transcribed from the specification in the same way, and their left-hand column is likewise this list's own label.
 
 **Rail.** No row is assigned to a rail. Which of the four rails (Ontological, Semantic, Epistemic, Universality) owns a given distinction is unresolved and is stated here as unresolved, not filled by guess. The list stands at `L8/L0/` because it crosses the rails; a row that is assigned a rail is then filed at that rail's directory and referenced from here.
 
@@ -590,6 +590,90 @@ Several inherited rows at `L8/L0/semantics/definitions/0.md` define a term by wh
 - federation / thesaurus union
 - similarity measure / semantic authority
 
+## The model's limitations, as the specification states them
+
+The specification has no section headed as limitations. The passages below are where it says, in its own words, what the Seven-Layer Model holds as untested, leaves unadjudicated, or has not yet instantiated, and where it limits what the architecture, a position in it, or a claim made under it establishes. They are gathered, not assessed: this list states no limitation the specification does not state, and it does not say whether the model has others. The left-hand column is this list's own label and carries no authority. A passage that also draws a distinction is quoted under Distinctions as well. Fifty passages.
+
+### Held as hypothesis or not yet tested
+
+| The limit | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| where semantic drift begins | MOST IMPORTANT: I THINK DRIFT LIVES HERE! NOT ANYWHERE ELSE...(NEEDS A LOT OF STUDY) … This statement is retained as a research hypothesis: semantic drift is expected to originate when the local L0 meaning contract changes or is misapplied. The hypothesis remains open to testing rather than being promoted to a settled rule. | L0, Research Note |
+| the boundary between formal mathematics and life | L2 may formalize exact relations about life, but L2 does not mathematically support life. … This boundary remains a research hypothesis until tested. | L3, Working life boundary hypothesis |
+| automation and the metadata contract | Machine-readable metadata may support automation, but the architecture does not assume that automation has been enabled or validated. Current research practice may remain manual until the metadata contract is tested. | Forward-face model, Standing rules |
+
+### Left unadjudicated
+
+| The limit | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| inherited concepts not expressly placed | Questionable inherited concepts are reserved with topology unadjudicated unless this specification expressly places them. | Seven-layer count and harmonization rule |
+| open scientific questions | Unless a row above expressly ratifies an owner and path, topology remains unadjudicated. No convenience placement in this document settles an open scientific question. | Harmonization Record, Controlling reserved-state rule |
+| origidity, certainty, intolerance | Candidate L1 semantics preserved; topology remains unadjudicated. | Harmonization Record, Inherited terms and their dispositions |
+| found, caught, naught | Their topology remains unadjudicated. | Harmonization Record, Inherited terms and their dispositions |
+| regress | Preserved as a prior unadjudicated holding concept; active path and owner remain unadjudicated. | Harmonization Record, Inherited terms and their dispositions |
+| corpus | the broader inherited term remains reserved where its exact role is not yet adjudicated. | Harmonization Record, Inherited terms and their dispositions |
+| reserved terms and owners | A reserved term remains available for research without manufacturing a directory or layer owner. | Harmonization Record |
+
+### Architecture and implementation
+
+| The limit | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| the exemplar repositories | The Autonomous and Auditonomous repositories are implementation work in progress; their current layouts do not control the architecture. Architecture and implementation status are separate claims. | Originating architectural constraint |
+| positions not instantiated | The canonical topology declares admissible and owned positions even when a present repository has not instantiated them. Current Autonomous, Auditonomous, and agnostic-method layouts are implementation work in progress and do not rewrite the architecture. | Harmonization Record |
+| the exemplars as they stand | What follows documents the two exemplars as they stand, including what is not yet as this specification states. | Exemplars as instantiated |
+| directory metadata and automation | No directory metadata, no automation in the layout | Exemplars as instantiated, What both exemplars carry |
+| rules on what a session may touch | No rule in either tree about what a session or any other intelligence may touch. The repository file that would carry such rules is held off. … The tree's silence on access is deliberate. | Exemplars as instantiated, What both exemplars carry; What the exemplars show |
+| Autonomous, not yet as stated | The catch-all holds material that belongs to other objects … Each leaves when its home is named. The provenance rows for the bound issuing bodies are not yet ledgered. | Exemplars as instantiated, Autonomous |
+| Auditonomous, not yet as stated | the first is not retired, and retiring it is the owner's act. The binding record says three files still take a definition of autonomous from somewhere other than the binding. The catch-all holds two Autonomous Theory files that leave once that work's home is named. The L0 epistemic rail is empty; its vocabulary stands at L5 as review status. | Exemplars as instantiated, Auditonomous |
+| layers that stand empty | L2: an empty formulas ledger. L1: empty, its dimensions fixed by content inside four L5 findings. … L0: the one locally authored definition; the other rails empty. | Exemplars as instantiated, Autonomous; Auditonomous |
+| what an empty position means | A canonical branch may remain empty when unused. … Unused canonical branches may remain empty without implying failure. | Architecture-wide dependency rules; L7, Acceptance / boundary check |
+| a rail with nothing authored | A rail may remain sparse or gate-only when no local representation has been authored. | L0, Output |
+| nothing released | Publications: a binder; nothing released. … Public egress: nothing released. | Exemplars as instantiated, Autonomous; Auditonomous |
+| a second work in a repository | the catch-all holds it until the owner names its home, and the architecture's place for a second work is a repository of its own, met here by peering. Whether it takes that route is the owner's call. | Exemplars as instantiated, What the exemplars show |
+
+### What its authority covers
+
+| The limit | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| the program it is authoritative for | The structure, layer boundaries, directory prose, machine-metadata distinction, and stated rationales are authoritative for this research program. | Authority |
+| the outline's own heading | APA-like hierarchy with notes • current working architecture | Structured Architecture Outline |
+| construction | Scientific construction proceeds from L0 outward only as dependencies are established. | Direction rule |
+| description and prescription | Description does not prescribe. A path can be observed or interpreted without becoming a normative requirement. Prescription requires an established dependency that has actually been tested or ratified to the degree the next layer needs. | 1. Purpose and controlling method |
+| what the topology does not say | The topology states positions and meaning. It states no rule about what any intelligence, a person, a session, a model, or an orchestrator, may or may not touch. | Canonical Research Directory Topology |
+| repository infrastructure | The layer tree is the discourse structure of a thing, not a command to refile unrelated repository infrastructure. | Canonical Research Directory Topology |
+| other implementations | Their presence does not assert that every external implementation must use the same filesystem vocabulary. | L7, Autonomous and Auditonomous: peering without semantic annexation |
+| what is enforced | no rule of no deletion is enforced anywhere: the one CI check checks integrity, not the absence of deletion. | Git and scientific memory |
+
+### What a position, a record, or a publication does not establish
+
+| The limit | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| semantic deference | This declared trust is not a claim that the definition is objectively true, not an endorsement of downstream claims, and not a transfer of authorship. | Contextual semantic route |
+| presence at the face | Presence, publication, copyright, patent status, custody, or provenance at L7 does not make an object valid, complete, true, or internally authored. | L7, Hard boundary |
+| the desk | Presence on the desk establishes nothing by itself. Provenance, custody, authority, copyright, patent status, permissions, internal consistency, and publication each answer different questions; none of them alone establishes scientific truth. | Forward-face model |
+| publication and legal status | Publication or legal status does not strengthen scientific evidence. | L7, Acceptance / boundary check |
+| exposure | Material crossing outward may lose fidelity and may never gain scientific maturity merely by being exposed. | Forward-face model, Standing rules |
+| the library | L6 records, preserves, and orients; it does not make the L5 research judgment or establish truth. | L6, Hard boundary |
+| Git history | Git history can support L6 reconstruction, but Git history and scientific memory/provenance are not the same object. | Git and scientific memory |
+| consensus and authority | Consensus, prose, authority, or usefulness cannot substitute for proof, measurement, or a lower-layer fact. | L5, Hard boundary |
+| realized work | L4 existence does not authorize its own L5 interpretation. | L4, Acceptance / boundary check |
+| engineering mathematics | L3 is not the realized L4 output and does not itself create empirical evidence. | L3, Hard boundary |
+| formal mathematics | No engineering tolerance, approximation quality, physical realization, measurement, or empirical truth is claimed here. | L2, Hard boundary |
+
+### The bounds on what may be claimed
+
+| The limit | The words, as the specification has them | Where in the specification |
+|---|---|---|
+| leaving the declared state space | The model may not silently step outside its state space and still claim continuity with the same system. | L1, State-space boundary — leaving the declared state space |
+| a result outside the state space | An out-of-space result either fails under the current model or motivates an explicit proposal for a revised state space. | L1, State-space and claim boundaries |
+| mathematics without an engineering bridge | A mathematical construction is allowed to remain mathematically valid even when no engineering realization exists. … The construction stops at the first unresolved required bridge. | L1, Mathematical permission is not automatic scientific or engineering permission |
+| exotic capability | FTL, unlimited power, perfect information, zero latency, infinite endurance, and similar assumptions may be studied conditionally. … They may not be used as free empirical resources unless the capability itself carries its own evidentiary and engineering burden. | L1, No exotic capability gets a free explanatory advantage |
+| build and claim | Build whatever the math permits. Claim only what the layer has earned. | L1, No exotic capability gets a free explanatory advantage |
+| speculation | The architecture is not anti-speculation. … The discipline is that unobserved or unengineered capability cannot be silently promoted downward into the foundational or physical claim space. | Observable science is bounded without forbidding speculation |
+| maturity, layer by layer | A mathematically valid object may stop at L2. Engineering feasibility must be earned at L3, realized work at L4, and scientific interpretation at L5. Packaging or publicity at L7 never promotes maturity by itself. | L1, State-space and claim boundaries |
+| a claim and its evidence | Claim is no broader than evidence/maturity. … Methods, exclusions, uncertainty, and inferential limits are disclosed. | L5, Acceptance / boundary check |
+| what a claim carries | A bounded claim/decision with cited dependencies, limitations, review status, and reproducibility information for L6 retention and L7 presentation. | L5, Output |
+
 ## Limitations
 
 What this list does not do, cannot establish, or has not reached.
@@ -597,7 +681,8 @@ What this list does not do, cannot establish, or has not reached.
 - It settles no meaning. The cited text controls, and a row here that differs from it is wrong.
 - It says nothing about whether any definition or distinction is true, valid, or complete. It records where words stand.
 - Which statements count as distinctions is a selection made in compiling the list. The owner has not adjudicated the selection.
-- The "Kept apart" labels are the list's own reading. A label can be wrong where the words are right.
+- Which passages count as limitations the specification states is likewise a selection made in compiling the list, and the owner has not adjudicated it. They are gathered from the specification only, not from the sheets. The section does not assess the model, and it does not say whether the model has limitations the specification leaves unstated.
+- The "Kept apart" and "The limit" labels are the list's own reading. A label can be wrong where the words are right.
 - No distinction is assigned to a rail.
 - The inherited controlled definitions are listed by term only. The term test asks whether each is a Term; it does not examine whether a row's meaning is right.
 - Coverage so far: the specification, version of 28 November 2026, and the "Does not hold" lists of the sheets beneath `L8/L0/` through `L8/L6/` and at `L7/provenance/`, `L7/governance/`, `L7/peering/`, and `L7/allications/`. The rest of each sheet, outside that list, is not gathered. The specification was searched by script for sentences that draw a contrast, and each one found was read; those judged to repeat a listed row were left out, and a contrast worded another way may have been missed.
