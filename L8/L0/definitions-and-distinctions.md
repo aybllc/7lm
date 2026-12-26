@@ -17,11 +17,11 @@
 
 ### Inherited controlled definitions
 
-Thirty-five rows stand at `L8/L0/semantics/definitions/0.md` under "Inherited controlled definitions", thirty-four in the first table and one in the second. They are what remains of seventy-two inherited rows after the term test was applied on 2026-12-22; the rows that stand are unchanged, word for word. The terms, in alphabetical order, with the meanings left where they stand:
+Thirty-seven rows stand at `L8/L0/semantics/definitions/0.md` under "Inherited controlled definitions", thirty-six in the first table and one in the second. They are what remains of seventy-two inherited rows after the term test was applied on 2026-12-22 and two retired rows were restored on 2026-12-26; the rows that stand are unchanged, word for word. The terms, in alphabetical order, with the meanings left where they stand:
 
-adjudication · agnostic · authority artifact · candidate owner · canonical · claim · composition · concept · controlling use · definition · definition status · early merge · epistemic status · equivalence · harmonization · identity · immutable binding · integrity · layer · layer owner · lexical change · live alternative · ontology · owner · pin · provenance · ratification · scientific validity · semantic authority · semantics · source-scoped meaning · supersession · tension · USO · value class
+adjudication · agnostic · authority artifact · candidate owner · canonical · claim · composition · concept · controlling use · definition · definition status · early merge · epistemic status · equivalence · fixed referent · harmonization · identity · immutable binding · integrity · layer · layer owner · lexical change · live alternative · ontology · owner · pin · provenance · ratification · scientific validity · semantic authority · semantics · source-scoped meaning · successor relation · supersession · tension · USO · value class
 
-Thirty-seven rows were retired under the term test and stand verbatim, each with its decision and reason, at `L8/L6/retired/term-test-2026-12-22/0.md`.
+Thirty-five rows are retired under the term test and stand verbatim, each with its decision and reason, at `L8/L6/retired/term-test-2026-12-22/0.md`.
 
 ### Terms the specification states in its own text
 
@@ -137,13 +137,13 @@ Every term on this list is put to the definition above and receives one decision
 
 Term itself passes: it is an ordinary word, but every decision below turns on it.
 
-The decisions are this list's recommendations under the owner's test. On the owner's instruction of 2026-12-22 the decisions on the inherited rows were applied: the thirty-seven rows rejected or consolidated were retired to `L8/L6/retired/term-test-2026-12-22/0.md`, and the thirty-five accepted rows stand unchanged. The record is `L8/L6/history/term-test-2026-12-22.md`. The decisions on the specification's own terms and on the reserved terms are not applied; they would need the specification's text changed.
+The decisions are this list's recommendations under the owner's test. On the owner's instruction of 2026-12-22 the decisions on the inherited rows were applied: the thirty-seven rows rejected or consolidated were retired to `L8/L6/retired/term-test-2026-12-22/0.md`, and the thirty-five accepted rows stand unchanged. On the owner's instruction of 2026-12-26 two of the retired rows, fixed referent and successor relation, were restored. The record is `L8/L6/history/term-test-2026-12-22.md`. The decisions on the specification's own terms and on the reserved terms are not applied; they would need the specification's text changed or a definition written.
 
 ### The inherited controlled definitions
 
-Of the seventy-two inherited terms: 35 accepted, 3 consolidated, 34 rejected. Applied 2026-12-22.
+Of the seventy-two inherited terms: 37 accepted, 3 consolidated, 32 rejected. Applied 2026-12-22; fixed referent and successor relation, rejected then, were restored on 2026-12-26 and are counted as accepted.
 
-Corrected 2026-12-25, after review. Eleven reasons below were first written with a statement the files do not support. Eight said that existing definitions resolve the term: broader term, calibration, controlled vocabulary, narrower term, quasi-synonym, related term, scale type, thesaurus. No definition of any of them is named or bound in this repository. Two said the term is borrowed from PROV-DM, where it is defined: fixed referent, successor relation. PROV-DM, the W3C Recommendation of 30 April 2013, as read on 2026-12-24, contains neither "referent" nor "successor". One, for agnostic, misstated the row's sense. The decisions were applied on the reasons as first written, which stand verbatim at `L8/L6/retired/term-test-2026-12-22/0.md`. The reasons below are the corrected ones; whether each decision holds is under Open.
+Corrected 2026-12-25, after review. Eleven reasons below were first written with a statement the files do not support. Eight said that existing definitions resolve the term: broader term, calibration, controlled vocabulary, narrower term, quasi-synonym, related term, scale type, thesaurus. No definition of any of them is named or bound in this repository. Two said the term is borrowed from PROV-DM, where it is defined: fixed referent, successor relation. PROV-DM, the W3C Recommendation of 30 April 2013, as read on 2026-12-24, contains neither "referent" nor "successor". One, for agnostic, misstated the row's sense. The decisions were applied on the reasons as first written; for the ten retired rows those stand verbatim at `L8/L6/retired/term-test-2026-12-22/0.md`. The reasons below are the corrected ones. Fixed referent and successor relation have since been restored; whether the eight other rejections hold is under Open.
 
 | Term | Decision | Reason |
 |---|---|---|
@@ -170,7 +170,7 @@ Corrected 2026-12-25, after review. Eleven reasons below were first written with
 | equivalence | Accept | Whether two expressions may be substituted is a finding. The ordinary word is used loosely for identity. |
 | failure | Reject | The ordinary meaning serves; the source definition is there where precision is wanted. |
 | federation | Reject | The row itself marks it a project analogy; clearer wording replaces it. Not used in the specification. |
-| fixed referent | Reject | Adapted from PROV-DM, which speaks of an entity's fixed aspects and does not use the word referent; the name appears to be the scaffold's own. Not used in the specification. Whether the rejection holds is open. |
+| fixed referent | Accept | Adapted from PROV-DM, which speaks of an entity's fixed aspects and does not use the word referent. The name appears to be the scaffold's own, and the methodology defines what it coins. Not used in the specification. Restored 2026-12-26. |
 | harmonization | Accept | Names the act that produced the specification and its record. The row records that no source defines it. |
 | identity | Accept | Two senses share the word: a relation between names, and a property of an instance. One row holds both; they should stand as two entries. |
 | immutable binding | Accept | Coined. "Never edited in place" is a duty an auditor tests. |
@@ -204,7 +204,7 @@ Corrected 2026-12-25, after review. Eleven reasons below were first written with
 | semantics | Accept | The row gives the language sense. The specification also calls ordinals "semantics" and names a Semantic rail, and the existing definition does not cover those uses. |
 | similarity measure | Reject | The ordinary meaning serves. That it never creates semantic authority is a rule. |
 | source-scoped meaning | Accept | Coined. It forbids merging competing meanings. |
-| successor relation | Reject | Adapted from PROV-DM, which defines a revision and does not use the word successor; the name appears to be the scaffold's own. Not used in the specification, though the standing row immutable binding uses it. Whether the rejection holds is open. |
+| successor relation | Accept | Adapted from PROV-DM, which defines a revision and does not use the word successor. The name appears to be the scaffold's own, and the methodology defines what it coins. Not used in the specification, but the standing row immutable binding requires it. Restored 2026-12-26. |
 | supersession | Accept | "Superseded" is a disposition. A composition's choice is never supersession, which the ordinary word would allow. |
 | synonym | Reject | The ordinary meaning serves. |
 | syntax | Reject | The ordinary meaning serves. Not used in the specification. |
@@ -692,8 +692,8 @@ What this list does not do, cannot establish, or has not reached.
 - The records the specification cites at `L8/L6/history/` are not in this repository. Nothing here was checked against them.
 - The term test is applied only to terms already on this list. The review of 2026-12-24 found terms of the specification that are not on it; they are named under Open and are not tested.
 - A decision under the term test is a recommendation until the owner has it applied. Those on the inherited rows are applied; those on the specification's terms and the reserved terms are not.
-- Applying the test retired rows; it rewrote none. The notes on the standing rows identity, integrity, ontology, semantics, lexical change, and USO are not acted on.
-- The words were checked against the repository as it stood on 2026-12-25. A later change to the specification or a sheet is not reflected until the list is next refined.
+- Applying the test retired rows, two of which are since restored; it rewrote none. The notes on the standing rows identity, integrity, ontology, semantics, lexical change, and USO are not acted on.
+- The words were checked against the repository as it stood on 2026-12-26. A later change to the specification or a sheet is not reflected until the list is next refined.
 - The list was reviewed on 2026-12-24. The statements, quote cuts, labels and citations the review showed to be wrong were corrected on 2026-12-25; what it left to the owner is under Open. No source standard other than PROV-DM was read, so each row's "Adapted from" basis is unverified.
 
 ## Open
@@ -713,7 +713,6 @@ Awaiting the owner's decision.
 - What makes a package "approved" and "L6-backed" for outward release, at L7, Directional inputs. The specification does not say who approves or what the backing must be.
 - Where a standing surface is held: a site, an account, an exposed interface, a repository page. The sheet `L7/allications/0.md` says no position in the current topology holds them.
 - USO has two statements: the inherited row, written against the prior scaffold's paths, and the specification's text. The inherited row's status is undecided with the rest of its table.
-- Whether the applied retirements of successor relation and fixed referent hold. Their reasons were corrected on 2026-12-25: PROV-DM uses neither word, so both names appear to be the scaffold's own, and the standing row immutable binding still uses "the successor relation".
 - Whether the eight applied rejections first reasoned on existing definitions hold: broader term, calibration, controlled vocabulary, narrower term, quasi-synonym, related term, scale type, thesaurus.
 - Whether the applied retirements of provisional, routing, rejection, scope, and Scientific Desktop hold. The review of 2026-12-24 put each in doubt, and the standing row candidate owner still uses "routing".
 - Whether like cases under the term test are to be decided alike. The review found pairs decided differently, among them the cut and the catch-all, harmonization and terminology, composition and routing, library and state space, peer and sheet.
